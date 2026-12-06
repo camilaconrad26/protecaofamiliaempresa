@@ -3,6 +3,8 @@
 Fonte: https://kyrondev.protecaofamiliaempresa.com (projeto Vercel `kyron-landing`, deploy de produção de 06/12/2026).
 Objetivo: servir de base para criar outra página com as mesmas informações.
 
+Imagens na pasta `img/`: capturas de tela de cada seção do site (`01`–`09`, PNG) e as imagens originais usadas no site (`projeto-*.webp`, `site-*.webp`).
+
 ---
 
 ## 0. Dados gerais
@@ -49,6 +51,11 @@ Fontes: **Geist** (400/500/600) e **Geist Mono** (400/500) — Google Fonts.
 
 ## 1. Hero (início)
 
+![Página inicial completa](img/01-inicio.png)
+
+*Captura: página inicial completa (hero, dores, blocos-resumo, CTA final e rodapé).*
+
+
 **Eyebrow:** TECNOLOGIA SOB MEDIDA PARA A ADVOCACIA
 
 **Título:** Seu escritório vendendo, organizando e atendendo no automático.
@@ -58,6 +65,13 @@ Fontes: **Geist** (400/500/600) e **Geist Mono** (400/500) — Google Fonts.
 **Botões:** Quero meu app personalizado · Ver o que está incluído ›
 
 **Imagem do hero:** navegador com `simulador.protecaofamiliaempresa.com`
+
+![Hero – desktop](img/projeto-tela-panorama.webp)
+
+![Hero – celular](img/site-tela-panorama-celular.webp)
+
+Arquivos: `img/projeto-tela-panorama.webp` (desktop) e `img/site-tela-panorama-celular.webp` (celular, sobreposto à direita).
+
 Legenda: *Tela real do Custo da Sucessão, um dos aplicativos criados pela Kyrondev · dados fictícios de demonstração*
 
 **Selos:** Conformidade com a LGPD · Tudo registrado no seu nome · Criado por advogados · Pagamentos processados pelo Asaas
@@ -93,6 +107,9 @@ Botões: Quero minha página de vendas → · Ver como funciona na prática ›
 ---
 
 ## 4. Sobre — "O que é a Kyrondev"
+
+![Sobre](img/02-sobre.png)
+
 
 **Título:** Tecnologia sob medida, pensada por quem advoga.
 
@@ -130,6 +147,11 @@ Um especialista em tecnologia e vendas que desenvolve sistemas. Ele transforma o
 ---
 
 ## 5. Soluções · na prática
+
+![Soluções](img/03-solucoes.png)
+
+*Captura: página Soluções completa (perguntas, demonstração, três frentes e garantias — seções 5 e 6).*
+
 
 ### Perguntas rotativas (pergunta → resposta "Com um sistema só seu")
 1. Se você ficasse uma semana sem responder o WhatsApp, o seu escritório continuaria vendendo?
@@ -257,6 +279,9 @@ Resumo curto: Serviços, planos, preços e parcerias definidos com você antes d
 
 ## 7. Projetos — "Construído e usado no próprio escritório."
 
+![Projetos](img/04-projetos.png)
+
+
 Aplicativos que rodam todos os dias na advocacia da fundadora. Toque em um projeto para abrir a apresentação.
 
 ### Custo da Sucessão
@@ -269,6 +294,15 @@ Aplicativos que rodam todos os dias na advocacia da fundadora. Toque em um proje
   - `recorte-cenario.webp` — Detalhe do cenário inventário hoje
   - `tela-memoria.webp` — Memória de cálculo com a fórmula de cada número
   - `tela-relatorio.webp` — Apresentação: os caminhos lado a lado
+
+![Panorama](img/projeto-tela-panorama.webp)
+
+![Cenário](img/projeto-recorte-cenario.webp)
+
+![Memória de cálculo](img/projeto-tela-memoria.webp)
+
+![Relatório](img/projeto-tela-relatorio.webp)
+
 
 ### Painel Continuum Capital
 - Categoria: Aplicativo de gestão
@@ -288,6 +322,9 @@ Modal de projeto: botão "Acessar o site original ↗" · nota "Dados fictícios
 
 ## 8. Como funciona — "Do primeiro encontro ao sistema rodando."
 
+![Como funciona](img/05-processo.png)
+
+
 1. **Contratação** — Você escolhe o plano e paga direto nesta página.
 2. **Desenho** — Reuniões para definir serviços, planos, preços e etapas.
 3. **Página de vendas** — Escrita, design, publicação e integração com o Asaas.
@@ -303,6 +340,11 @@ Modal de projeto: botão "Acessar o site original ↗" · nota "Dados fictícios
 ---
 
 ## 9. Planos — "Escolha o tamanho do seu projeto."
+
+![Planos e checkout](img/06-planos.png)
+
+*Captura: página Planos (cartões, comparativo, extras e checkout — seções 9 e 10). O formulário de pagamento aparece vazio na captura porque depende do servidor de pagamento.*
+
 
 Sem mensalidade obrigatória. Tudo registrado no seu nome.
 
@@ -405,6 +447,9 @@ Técnico: o checkout chama a Edge Function Supabase `kyron-pagamento` (ações `
 
 ## 11. Dúvidas frequentes — "Antes de contratar."
 
+![Dúvidas](img/08-duvidas.png)
+
+
 - **Preciso entender de tecnologia?** Não. Você nos conta como trabalha; nós traduzimos isso em página, checkout e aplicativo. O uso do dia a dia é simples, no computador ou no celular.
 - **O sistema fica no meu nome?** Sim. Domínio, servidor, banco de dados e integrações são registrados para você. Você não fica preso à Kyrondev.
 - **Quanto tempo leva?** Depende do plano e do envio do material (logo, textos, serviços e valores). O cronograma é apresentado na primeira reunião.
@@ -425,6 +470,9 @@ Botões: Escolher meu plano · Enviar minha ideia · Falar no WhatsApp
 ---
 
 ## 13. Formulário "Fale com a Kyrondev" (modal)
+
+![Modal Fale conosco](img/09-modal-contato.png)
+
 
 **Título:** Vamos conversar sobre o seu escritório?
 Texto: Não encontrou o plano certo, quer algo sob medida ou ainda está amadurecendo a ideia? Preencha o formulário e respondemos pelo WhatsApp ou e-mail.
