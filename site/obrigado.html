@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mensagem recebida — Continuum Capital</title>
+<meta name="robots" content="noindex">
+
+<!-- Métricas: a conversão real é medida AQUI (página de obrigado) -->
+<script src="track.js?v=20261105b"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#F7F3EA;--ink:#1C2B22;--green-900:#16301F;--green-800:#1E4230;--gold:#B2986B;--muted:#68756D}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Hanken Grotesk',sans-serif;background:var(--cream);color:var(--ink);min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;text-align:center;line-height:1.6}
+.box{max-width:520px}
+.mark{width:64px;height:64px;border-radius:50%;background:#E9EFE7;color:var(--green-800);display:flex;align-items:center;justify-content:center;margin:0 auto 26px}
+h1{font-family:'Playfair Display',serif;font-size:2rem;font-weight:500;margin-bottom:14px}
+p{color:var(--muted);margin-bottom:10px}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:.95rem;border-radius:8px;padding:13px 22px;text-decoration:none;transition:.2s}
+.btn-primary{background:var(--green-900);color:#F4EFE3}
+.btn-primary:hover{background:var(--green-800)}
+.btn-outline{border:1px solid #CFC8B4;color:var(--ink)}
+.btn-outline:hover{border-color:var(--green-900)}
+</style>
+</head>
+<body>
+<div class="box">
+  <div class="mark"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></div>
+  <h1>Recebemos sua mensagem.</h1>
+  <p>Obrigada pelo contato. A Camila responde pessoalmente — você receberá um retorno em breve com os próximos passos.</p>
+  <p>Se preferir agilizar, fale conosco agora pelo WhatsApp.</p>
+  <div class="btns">
+    <a class="btn btn-primary" href="https://wa.me/5551998635168" target="_blank" rel="noopener">Falar no WhatsApp</a>
+    <a class="btn btn-outline" href="index.html">Voltar ao site</a>
+  </div>
+  <p style="margin-top:30px;padding-top:20px;border-top:1px solid #E6E0D1;font-size:.78rem;line-height:1.6;color:var(--muted)">Continuum Capital — Advocacia Patrimonial<br>Responsável técnica: Camila Conrad · Advogada · OAB/RS 114.654</p>
+</div>
+<script>
+/* Conversão confirmada: dispara aqui, onde o carregamento da página garante o envio.
+   ?origem=contato | ?origem=d180 vem do campo _next de cada formulário. */
+(function () {
+  var p = new URLSearchParams(location.search);
+  var origem = p.get('origem') === 'd180' ? 'd180' : (p.get('origem') === 'contato' ? 'contato' : 'desconhecida');
+  if (window.ccTrack) ccTrack('generate_lead', { form: origem }, 'Lead');
+})();
+</script>
+</body>
+</html>

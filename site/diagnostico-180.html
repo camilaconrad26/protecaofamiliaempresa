@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diagnóstico patrimonial gratuito (D180) | Camila Conrad</title>
+<meta name="description" content="Diagnóstico 180 gratuito: 30 perguntas sobre empresa, família, sociedade e governança. Ao final, você recebe o nível de risco de cada área e o relatório em PDF.">
+<link rel="canonical" href="https://protecaofamiliaempresa.com/diagnostico-180.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Diagnóstico 180 Patrimonial — gratuito e sigiloso">
+<meta property="og:description" content="30 perguntas, cerca de 8 minutos. Ao final, o retrato da sua estrutura em quatro eixos e o relatório em PDF.">
+<meta property="og:url" content="https://protecaofamiliaempresa.com/diagnostico-180.html">
+<meta property="og:image" content="https://protecaofamiliaempresa.com/camila-conrad.jpg">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="track.js?v=20261212b"></script>
+<style>
+:root{--cream:#F7F3EA;--cream-2:#FDFBF6;--ink:#1C2B22;--green-950:#122419;--green-900:#16301F;--green-800:#1E4230;--panel-line:#2E4F3C;--gold:#B2986B;--gold-light:#CDB88E;--muted:#68756D;--line:#E6E0D1;--serif:'Playfair Display',Georgia,serif;--sans:'Hanken Grotesk',sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;min-height:100vh;display:flex;flex-direction:column}
+a{color:inherit;text-decoration:none}
+.topbar{background:rgba(247,243,234,.94);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20;backdrop-filter:blur(6px)}
+.topbar .in{max-width:760px;margin:0 auto;padding:0 20px;height:60px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:1.08rem;color:var(--green-900)}
+.brand b{font-weight:500}
+.brand .uu{color:var(--gold)}
+.pill{font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--green-800);background:#E9EFE7;border:1px solid #D5DFD1;border-radius:99px;padding:5px 11px}
+main{flex:1;width:100%;max-width:760px;margin:0 auto;padding:clamp(18px,4vw,36px) clamp(14px,4vw,20px) 60px}
+.tela{display:none}
+.tela.ativa{display:block;animation:fade .28s ease}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* Abertura */
+.hero{background:linear-gradient(160deg,var(--green-900),var(--green-950));color:#EAE6D8;border-radius:18px;padding:clamp(24px,5vw,40px)}
+.hero .tag{font-size:.72rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--gold-light)}
+.hero h1{font-family:var(--serif);font-size:clamp(1.55rem,4vw,2.25rem);font-weight:500;line-height:1.25;margin:12px 0 14px;color:#F7F3E7}
+.hero p{color:#B9C8BC;font-size:.98rem;margin-bottom:10px}
+.passos{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:22px 0}
+.passos li{border:1px solid var(--panel-line);border-radius:12px;padding:14px;background:rgba(255,255,255,.04)}
+.passos b{display:block;font-family:var(--serif);color:var(--gold-light);font-size:1.05rem;margin-bottom:4px}
+.passos span{font-size:.86rem;color:#AEBFB2;line-height:1.45;display:block}
+.eixos-lista{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 22px}
+.eixos-lista span{font-size:.8rem;border:1px solid var(--panel-line);border-radius:99px;padding:5px 12px;color:#D7E0D8}
+.sigilo{display:flex;gap:10px;font-size:.86rem;color:#C8D4C9;background:rgba(255,255,255,.05);border:1px solid var(--panel-line);border-radius:10px;padding:12px 14px;margin-top:18px}
+.assin{margin-top:18px;font-size:.84rem;color:#9DB2A4}
+.assin b{color:#F2EDDF;font-weight:600}
+
+/* Cartão de pergunta */
+.card{background:var(--cream-2);border:1px solid var(--line);border-radius:18px;padding:clamp(18px,4.5vw,32px);box-shadow:0 18px 40px -30px rgba(22,48,31,.35)}
+.prog-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
+.prog-top .marca{font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.prog-top .pct{font-size:.8rem;font-weight:600;color:var(--muted)}
+.segs{display:grid;grid-template-columns:6fr 6fr 6fr 6fr 6fr;gap:6px;margin-bottom:22px}
+.seg{height:6px;background:#E8E2D2;border-radius:99px;overflow:hidden}
+.seg i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--green-800),var(--gold));border-radius:99px;transition:width .3s}
+.bloco{display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:4px}
+.bloco b{font-family:var(--serif);font-size:1.05rem;font-weight:600;color:var(--green-900)}
+.bloco span{font-size:.75rem;font-weight:700;background:#EFEADD;color:var(--muted);border-radius:99px;padding:3px 9px}
+.intro-bloco{text-align:center;font-size:.86rem;color:var(--muted);margin-bottom:14px}
+.q{text-align:center;font-family:var(--serif);font-size:clamp(1.15rem,3vw,1.42rem);font-weight:600;line-height:1.35;padding-bottom:16px;border-bottom:2px solid var(--gold);margin-bottom:18px}
+.opts{display:grid;gap:10px}
+.opt{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid #DAD3C0;border-radius:11px;padding:14px 15px;cursor:pointer;font-size:.93rem;line-height:1.45;transition:.15s;position:relative}
+.opt:hover{border-color:var(--gold)}
+.opt input{position:absolute;opacity:0;pointer-events:none}
+.opt .r{flex:none;width:18px;height:18px;border-radius:50%;border:1.6px solid #A9B2A9;margin-top:2px;display:flex;align-items:center;justify-content:center}
+.opt .n{font-weight:700;color:var(--green-900);margin-right:2px}
+.opt.sel{border-color:var(--green-800);background:#F1F5EF;box-shadow:0 0 0 1px var(--green-800)}
+.opt.sel .r{border-color:var(--green-800)}
+.opt.sel .r::after{content:'';width:9px;height:9px;border-radius:50%;background:var(--green-800)}
+.opt.sec{color:var(--muted)}
+.opt:focus-within{outline:2px solid var(--gold);outline-offset:2px}
+.nav{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:var(--sans);font-weight:600;font-size:.96rem;border-radius:99px;padding:14px 22px;border:1px solid transparent;cursor:pointer;transition:.2s}
+.btn-primary{background:var(--green-900);color:#F4EFE3}
+.btn-primary:hover{background:var(--green-800)}
+.btn-primary[disabled]{background:#9DAE9F;cursor:not-allowed}
+.btn-ghost{background:#fff;border-color:#CFC8B4;color:var(--ink)}
+.btn-ghost:hover{border-color:var(--green-900)}
+.btn-gold{background:var(--gold);color:#1C1A12}
+.btn-gold:hover{background:#A3895D}
+.btn-lg{padding:16px 28px;font-size:1rem}
+.lembrete{text-align:center;font-size:.8rem;color:var(--muted);margin-top:16px}
+
+/* Contato */
+.ok{width:58px;height:58px;border-radius:50%;background:var(--green-800);color:#F4EFE3;display:flex;align-items:center;justify-content:center;margin:0 auto 12px}
+.centro{text-align:center}
+.tag2{font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.card h2{font-family:var(--serif);font-size:1.45rem;font-weight:600;margin:6px 0 6px}
+.card .desc{color:var(--muted);font-size:.93rem;margin-bottom:20px}
+.campo{margin-bottom:14px;text-align:left}
+.campo label{display:block;font-size:.88rem;font-weight:600;margin-bottom:6px}
+.campo label .req{color:#A8452D}
+.campo input{width:100%;font-family:var(--sans);font-size:.98rem;background:#fff;border:1px solid #DAD3C0;border-radius:10px;padding:13px 14px;color:var(--ink)}
+.campo input:focus{outline:2px solid var(--green-800);outline-offset:1px}
+.dupla{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:.85rem;color:var(--muted);text-align:left;margin:6px 0 18px}
+.consent input{margin-top:4px;accent-color:var(--green-800)}
+.consent a{text-decoration:underline;color:var(--green-800)}
+.pdf-aviso{display:flex;gap:12px;align-items:flex-start;text-align:left;background:#F2F5EE;border:1px solid #D5DFD1;border-radius:12px;padding:14px 16px;font-size:.88rem;margin-bottom:18px}
+.pdf-aviso b{display:block;color:var(--green-900)}
+.erro{display:none;color:#A8452D;font-size:.86rem;font-weight:600;margin:-6px 0 14px;text-align:left}
+.hp{position:absolute;left:-9999px;opacity:0}
+.mt{background:rgba(226,190,104,.45);color:inherit;padding:0 .12em;border-radius:3px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.hero .mt{background:rgba(205,184,142,.32);color:#FFF8E8}
+
+/* Carregando */
+.carregando{text-align:center;padding:70px 20px}
+.spin{width:46px;height:46px;border-radius:50%;border:3px solid #E3DDCC;border-top-color:var(--green-800);margin:0 auto 18px;animation:gira 1s linear infinite}
+@keyframes gira{to{transform:rotate(360deg)}}
+.carregando p{color:var(--muted)}
+.carregando h2{font-family:var(--serif);font-weight:500;font-size:1.4rem;margin-bottom:6px}
+
+footer{font-size:.78rem;color:var(--muted);text-align:center;padding:18px 20px 28px;line-height:1.6}
+footer a{text-decoration:underline}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:60;display:flex;align-items:center;justify-content:center;background:#1F7A4D;color:#fff;width:50px;height:50px;border-radius:50%;box-shadow:0 12px 30px -10px rgba(0,0,0,.45)}
+@media(max-width:640px){.passos{grid-template-columns:1fr}.dupla{grid-template-columns:1fr}.pill{display:none}.wa-float{width:46px;height:46px;right:12px;bottom:12px}}
+
+/* ===== Revisão 14/12 ===== */
+.topo-dir{display:flex;align-items:center;gap:14px}
+.topbar a.volta{font-size:.85rem;font-weight:600;color:var(--muted);padding:10px 0}
+.topbar a.volta:hover{color:var(--green-900)}
+body:has(#t-inicio:not(.ativa)) .topbar a.volta{display:none}
+.so-cel{display:none}
+@media(max-width:640px){.so-cel{display:inline-flex;margin:4px 0 22px}}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="in">
+    <a href="index.html" class="brand" aria-label="Continuum Capital — voltar ao site">
+      <svg width="28" height="17" viewBox="0 0 40 22" fill="none" aria-hidden="true"><path d="M11 1C5.5 1 1 5.5 1 11s4.5 10 10 10c4 0 7-2 9-5.2M29 21c5.5 0 10-4.5 10-10S34.5 1 29 1c-4 0-7 2-9 5.2" stroke="#16301F" stroke-width="2.2" stroke-linecap="round"/></svg>
+      <b>Contin<span class="uu">uu</span>m Capital</b>
+    </a>
+    <div class="topo-dir"><a class="volta" href="index.html">&larr; Voltar ao site</a><span class="pill">Diagnóstico 180</span></div>
+  </div>
+</header>
+
+<main>
+  <!-- TELA 0: apresentação -->
+  <section class="tela ativa" id="t-inicio">
+    <div class="hero">
+      <p class="tag">Diagnóstico 180 · Proteção patrimonial para família e empresa</p>
+      <h1>Em 8 minutos, descubra <mark class="mt">onde estão os riscos</mark> para a sua empresa, a sua família e o seu patrimônio.</h1>
+      <p>São 30 perguntas de múltipla escolha, uma por tela. Em cada uma, escolha a alternativa que mais se parece com a sua realidade hoje. Se não souber, marque "Não sei": o que você não sabe também conta.</p>
+      <button class="btn btn-gold btn-lg so-cel" type="button" onclick="document.getElementById('btnComecar').click()">Começar o diagnóstico →</button>
+      <p>Ao final, você vê <mark class="mt">o nível de risco de cada área</mark> e recebe o <mark class="mt">relatório em PDF</mark>. Sem estrutura, a transmissão do patrimônio pode consumir de 10% a 20% do seu valor; planejar antes permite conhecer esses custos e prazos com antecedência.</p>
+      <ol class="passos">
+        <li><b>1 · Responda</b><span>30 perguntas em 5 blocos, cerca de 8 minutos.</span></li>
+        <li><b>2 · Veja a análise</b><span>O nível de risco de cada área, em linguagem simples, e o que cada risco significa na prática.</span></li>
+        <li><b>3 · Baixe em PDF</b><span>O relatório completo fica pronto para guardar e levar para a conversa.</span></li>
+      </ol>
+      <div class="eixos-lista"><span>Abertura</span><span>Empresarial</span><span>Família</span><span>Societário</span><span>Governança</span></div>
+      <button class="btn btn-gold btn-lg" id="btnComecar" type="button">Começar o diagnóstico →</button>
+      <div class="sigilo">🔒&nbsp;<span>As respostas são sigilosas, nos termos do Estatuto da Advocacia, do Código de Ética e da LGPD. Os seus dados de contato só são pedidos no final.</span></div>
+      <p class="assin"><b>Camila Conrad</b> · Advogada · OAB/RS 114.654</p>
+    </div>
+  </section>
+
+  <!-- TELA 1: perguntas -->
+  <section class="tela" id="t-pergunta">
+    <div class="card">
+      <div class="prog-top"><span class="marca">Diagnóstico 180</span><span class="pct" id="pct">0% concluído</span></div>
+      <div class="segs" id="segs"></div>
+      <div class="bloco"><b id="blocoNome"></b><span id="blocoPos"></span></div>
+      <p class="intro-bloco" id="blocoIntro"></p>
+      <h2 class="q" id="qTexto"></h2>
+      <div class="opts" id="opts" role="radiogroup"></div>
+      <div class="nav">
+        <button class="btn btn-ghost" id="btnVoltar" type="button">Voltar</button>
+        <button class="btn btn-primary" id="btnProx" type="button" disabled>Próxima pergunta →</button>
+      </div>
+      <p class="lembrete">📄 Ao final, a sua análise fica pronta para <mark class="mt">baixar em PDF</mark>.</p>
+    </div>
+  </section>
+
+  <!-- TELA 2: contato -->
+  <section class="tela" id="t-contato">
+    <form class="card centro" id="formContato" novalidate>
+      <div class="ok"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></div>
+      <p class="tag2">Questionário concluído</p>
+      <h2>Como podemos chamar você?</h2>
+      <p class="desc">Falta só isso para abrir a sua análise e liberar o relatório em PDF.</p>
+      <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="campo"><label for="cNome">Nome completo <span class="req">*</span></label><input id="cNome" name="Nome" autocomplete="name" required></div>
+      <div class="dupla">
+        <div class="campo"><label for="cTel">WhatsApp <span class="req">*</span></label><input id="cTel" name="Telefone-WhatsApp" type="tel" autocomplete="tel" inputmode="tel" required placeholder="(51) 99999-9999"></div>
+        <div class="campo"><label for="cEmail">E-mail <span class="req">*</span></label><input id="cEmail" name="E-mail" type="email" autocomplete="email" required></div>
+      </div>
+      <div class="dupla">
+        <div class="campo"><label for="cCidade">Cidade/UF</label><input id="cCidade" name="Cidade-Estado" autocomplete="address-level2"></div>
+        <div class="campo"><label for="cEmpresa">Empresa (opcional)</label><input id="cEmpresa" name="Empresa" autocomplete="organization"></div>
+      </div>
+      <div class="pdf-aviso"><span aria-hidden="true">📄</span><span><b>Na próxima tela: a sua análise e o PDF.</b>Você vê o nível de risco de cada área, o que ele significa e por onde começar, e baixa o relatório completo.</span></div>
+      <label class="consent"><input type="checkbox" id="cLgpd" required><span>Aceito a <a href="politica-de-privacidade.html" target="_blank">política de privacidade</a> e o tratamento sigiloso dos meus dados para este diagnóstico.</span></label>
+      <p class="erro" id="erroContato"></p>
+      <button class="btn btn-primary btn-lg" style="width:100%" type="submit" id="btnConcluir">Concluir e ver minha análise →</button>
+      <button class="btn btn-ghost" style="width:100%;margin-top:10px" type="button" id="btnRevisar">← Revisar respostas</button>
+    </form>
+  </section>
+
+  <!-- TELA 3: preparando -->
+  <section class="tela" id="t-carregando">
+    <div class="carregando"><div class="spin"></div><h2>Preparando a sua análise…</h2><p>Organizando o retrato dos quatro eixos e o relatório em PDF.</p></div>
+  </section>
+</main>
+
+<footer>Continuum Capital — Advocacia Patrimonial · Responsável técnica: Camila Conrad · Advogada · OAB/RS 114.654<br><a href="politica-de-privacidade.html">Política de privacidade</a></footer>
+
+<a class="wa-float" href="https://wa.me/5551998635168?text=Ol%C3%A1%2C%20Dra.%20Camila!%20Estou%20no%20Diagn%C3%B3stico%20180%20e%20tenho%20uma%20d%C3%BAvida." target="_blank" rel="noopener" data-track="d180-flutuante" aria-label="Tirar dúvida pelo WhatsApp"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg></a>
+
+<script src="d180-motor.js?v=20261212b"></script>
+<script>
+(function () {
+  'use strict';
+  var SB_URL = 'https://kerssctooyqryzofbrzd.supabase.co';
+  var SB_KEY = 'sb_publishable_4WnaNZI9UIN0QZzpdHM1WQ_KVDJ6UsG';
+  var WHATS = 'https://wa.me/5551998635168';
+  var D = window.D180;
+
+  // Lista linear de perguntas, com o bloco de cada uma
+  var lista = [];
+  D.BLOCOS.forEach(function (b, bi) { b.perguntas.forEach(function (p, pi) { lista.push({ b: b, bi: bi, p: p, pi: pi }); }); });
+  var TOTAL = lista.length;
+
+  var resp = {}, i = 0;
+  try { var salvo = JSON.parse(sessionStorage.getItem('d180_progresso') || 'null'); if (salvo) { resp = salvo.resp || {}; i = Math.min(salvo.i || 0, TOTAL - 1); } } catch (e) {}
+  function salvar() { try { sessionStorage.setItem('d180_progresso', JSON.stringify({ resp: resp, i: i })); } catch (e) {} }
+  function track(n, p, fb) { try { if (window.ccTrack) ccTrack(n, p || {}, fb); } catch (e) {} }
+
+  function mostrar(id) {
+    Array.prototype.forEach.call(document.querySelectorAll('.tela'), function (t) { t.classList.toggle('ativa', t.id === id); });
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  // Barra segmentada: um segmento por bloco
+  var segs = document.getElementById('segs');
+  segs.style.gridTemplateColumns = D.BLOCOS.map(function (b) { return b.perguntas.length + 'fr'; }).join(' ');
+  segs.innerHTML = D.BLOCOS.map(function () { return '<div class="seg"><i></i></div>'; }).join('');
+
+  var elOpts = document.getElementById('opts'), btnProx = document.getElementById('btnProx');
+
+  function render() {
+    var it = lista[i], b = it.b, p = it.p;
+    var feitas = Object.keys(resp).length;
+    document.getElementById('pct').textContent = Math.round(i / TOTAL * 100) + '% concluído';
+    Array.prototype.forEach.call(segs.querySelectorAll('.seg i'), function (bar, k) {
+      var ini = 0; for (var x = 0; x < k; x++) ini += D.BLOCOS[x].perguntas.length;
+      var tam = D.BLOCOS[k].perguntas.length;
+      bar.style.width = Math.max(0, Math.min(1, (i - ini) / tam)) * 100 + '%';
+    });
+    document.getElementById('blocoNome').textContent = b.nome;
+    document.getElementById('blocoPos').textContent = (it.pi + 1) + ' de ' + b.perguntas.length;
+    document.getElementById('blocoIntro').textContent = it.pi === 0 ? b.intro : 'Responda pensando na sua realidade hoje.';
+    document.getElementById('qTexto').textContent = p.texto;
+
+    var opcoes = [];
+    if (b.percepcao) opcoes = [['Sim', 'Sim'], ['Não', 'Não'], ['Não sei', 'Não sei']];
+    else {
+      p.opcoes.forEach(function (o, k) { opcoes.push([k + 1, '<span class="n">' + (k + 1) + ' –</span> ' + o]); });
+      opcoes.push([D.NS, 'Não sei', 'sec']);
+      if (p.naoAplica) opcoes.push([D.NA, 'Não se aplica: ' + p.naoAplica.charAt(0).toLowerCase() + p.naoAplica.slice(1), 'sec']);
+    }
+    elOpts.innerHTML = opcoes.map(function (o, k) {
+      var sel = resp[p.id] === o[0];
+      return '<label class="opt' + (sel ? ' sel' : '') + (o[2] ? ' ' + o[2] : '') + '"><input type="radio" name="q" value="' + k + '"' + (sel ? ' checked' : '') + '><span class="r"></span><span>' + o[1] + '</span></label>';
+    }).join('');
+    Array.prototype.forEach.call(elOpts.querySelectorAll('input'), function (inp) {
+      inp.addEventListener('change', function () {
+        resp[p.id] = opcoes[+inp.value][0];
+        Array.prototype.forEach.call(elOpts.querySelectorAll('.opt'), function (l) { l.classList.toggle('sel', l.contains(inp)); });
+        btnProx.disabled = false; salvar();
+      });
+    });
+    btnProx.disabled = !(p.id in resp);
+    btnProx.innerHTML = i === TOTAL - 1 ? 'Concluir questionário →' : 'Próxima pergunta →';
+  }
+
+  document.getElementById('btnComecar').addEventListener('click', function () {
+    track('d180_inicio'); mostrar('t-pergunta'); render();
+  });
+  btnProx.addEventListener('click', function () {
+    if (btnProx.disabled) return;
+    var antes = lista[i].bi;
+    if (i < TOTAL - 1) {
+      i++; salvar(); render(); window.scrollTo({ top: 0, behavior: 'smooth' });
+      if (lista[i].bi !== antes) track('d180_step', { etapa: antes + 1, titulo: D.BLOCOS[antes].nome });
+    } else {
+      track('d180_step', { etapa: antes + 1, titulo: D.BLOCOS[antes].nome });
+      mostrar('t-contato'); setTimeout(function () { document.getElementById('cNome').focus(); }, 300);
+    }
+  });
+  document.getElementById('btnVoltar').addEventListener('click', function () {
+    if (i === 0) { mostrar('t-inicio'); return; }
+    i--; salvar(); render();
+  });
+  document.getElementById('btnRevisar').addEventListener('click', function () { mostrar('t-pergunta'); render(); });
+
+  // Se a pessoa voltou com respostas salvas, o botão de início retoma de onde parou
+  if (Object.keys(resp).length) document.getElementById('btnComecar').textContent = 'Continuar de onde parei →';
+
+  /* ---------- envio ---------- */
+  function uuid() {
+    if (window.crypto && crypto.randomUUID) return crypto.randomUUID();
+    return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, function (c) { var r = Math.random() * 16 | 0; return (c === 'x' ? r : (r & 3 | 8)).toString(16); });
+  }
+  function comTimeout(pr, ms) { return Promise.race([pr, new Promise(function (_, rej) { setTimeout(function () { rej(new Error('timeout')); }, ms); })]); }
+
+  document.getElementById('formContato').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var f = e.target, erro = document.getElementById('erroContato');
+    var nome = f['Nome'].value.trim(), tel = f['Telefone-WhatsApp'].value.trim(), email = f['E-mail'].value.trim();
+    var msg = '';
+    if (!nome) msg = 'Informe o seu nome.';
+    else if (tel.replace(/\D/g, '').length < 10) msg = 'Informe um WhatsApp com DDD.';
+    else if (!/^\S+@\S+\.\S+$/.test(email)) msg = 'Informe um e-mail válido.';
+    else if (!document.getElementById('cLgpd').checked) msg = 'Para gerar a análise, é preciso aceitar a política de privacidade.';
+    if (msg) { erro.textContent = msg; erro.style.display = 'block'; return; }
+    erro.style.display = 'none';
+    if (f['_honey'].value) return;
+
+    var leadId = uuid();
+    var extra = { nome: nome, empresa: f['Empresa'].value.trim(), leadId: leadId };
+    var analise = D.analisar(resp, extra);
+    try { sessionStorage.setItem('d180_analise', JSON.stringify(analise)); } catch (err) {}
+
+    var respostas = D.respostasCRM(resp);
+    respostas['Empresa'] = extra.empresa || '—';
+    respostas['Análise de riscos (automática)'] = D.resumoCRM(analise);
+
+    var payload = {
+      id: leadId, origem: 'd180', nome: nome, email: email, telefone: tel,
+      cidade: f['Cidade-Estado'].value.trim() || null,
+      assunto: 'Diagnóstico 180 · risco ' + analise.geral.risco + '/100 (' + analise.geral.faixaNome.toLowerCase() + ')',
+      mensagem: null, respostas: respostas,
+      score: analise.geral.risco
+    };
+
+    var btn = document.getElementById('btnConcluir'); btn.disabled = true; btn.textContent = 'Gerando a sua análise…';
+    mostrar('t-carregando');
+
+    var gravar = fetch(SB_URL + '/rest/v1/leads', {
+      method: 'POST', keepalive: true,
+      headers: { 'Content-Type': 'application/json', apikey: SB_KEY, Authorization: 'Bearer ' + SB_KEY, Prefer: 'return=minimal' },
+      body: JSON.stringify(payload)
+    }).then(function (r) { if (!r.ok) throw new Error('supabase ' + r.status); return true; });
+
+    var aviso = {}; aviso['Nome'] = nome; aviso['E-mail'] = email; aviso['Telefone-WhatsApp'] = tel;
+    aviso['Cidade-Estado'] = payload.cidade || ''; aviso['Empresa'] = extra.empresa;
+    aviso['Risco geral'] = payload.assunto; aviso._origem = 'd180';
+    Object.keys(respostas).forEach(function (k) { if (typeof respostas[k] === 'string') aviso[k] = respostas[k]; });
+    var email$ = fetch('enviar.php', { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(aviso) })
+      .then(function (r) { return r.ok ? r.json() : { ok: false }; }).then(function (j) { return !!(j && j.ok); }).catch(function () { return false; });
+
+    var minimo = new Promise(function (res) { setTimeout(res, 1600); });
+    comTimeout(gravar, 9000)
+      .catch(function () { return comTimeout(email$, 5000).then(function (ok) { if (!ok) throw new Error('falhou'); }); })
+      .then(function () { return minimo; })
+      .then(function () {
+        try { sessionStorage.removeItem('d180_progresso'); } catch (err) {}
+        location.href = 'diagnostico-resultado.html';
+      })
+      .catch(function () {
+        mostrar('t-contato');
+        btn.disabled = false; btn.textContent = 'Concluir e ver minha análise →';
+        erro.innerHTML = 'Não conseguimos registrar agora. As suas respostas continuam salvas: tente de novo em instantes ou <a href="' + WHATS + '" target="_blank" rel="noopener" style="text-decoration:underline">fale pelo WhatsApp</a>.';
+        erro.style.display = 'block';
+      });
+  });
+})();
+</script>
+</body>
+</html>
