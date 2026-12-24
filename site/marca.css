@@ -118,5 +118,5 @@ section.faq{background:#FAF5E9}
 .hero mark.mt{background:none;color:#CBA063;padding:0;box-shadow:none}
 .hero h1 mark.mt{font-style:italic}
 @media(max-width:340px){.cab .container,.header .container{gap:4px}.menu-toggle{padding:10px 2px;margin-left:0}.brand{gap:7px}.brand .marca small{font-size:.54rem;letter-spacing:0}.btn-cab{padding:8px}}
-@media(prefers-reduced-motion:reduce){.eyebrow::before{transform:none!important}}
-.custo .eyebrow::before{transform:none!important}
+@media(prefers-reduced-motion:reduce){.eyebrow::before{width:28px!important;transform:none!important}}
+.custo .eyebrow::before{width:28px!important;transform:none!important}
