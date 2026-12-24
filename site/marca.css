@@ -1,0 +1,121 @@
+/* Camila Conrad · Advocacia Patrimonial — camada comum da identidade "estratos"
+   60% fundo calmo, 30% verde estrutural, 10% latão. O latão marca, nunca preenche.
+   Verde Meia-Noite #0B1813 · Verde Estante #1E4435 · Creme #F3ECDB · Pergaminho #E7DDC7 · Latão #CBA063 (escuro) #7E5E27 (claro) */
+:root{--mono:'IBM Plex Mono',ui-monospace,Consolas,monospace;--fio-escuro:rgba(243,236,219,.14);--radius:6px}
+
+/* Áreas escuras: as mesmas variáveis, com os tons do modo escuro */
+body>.hero,#t-inicio>.hero,.sobre,#metodologia,.art-capa,.cta,.footer,.caso,.sinais-box,.bloco-lp.escura{--gold:#CBA063}
+body>.hero,#t-inicio>section.hero,#metodologia,.art-capa{
+  --cream:#0B1813;--cream-2:#13271F;--ink:#F3ECDB;--green-800:#CBA063;--muted:#94A091;--line:rgba(243,236,219,.14);
+  background:#0B1813;color:#F3ECDB}
+/* Fundo "grade" do carrossel */
+body>.hero,#t-inicio>section.hero,#metodologia,.art-capa{background-image:linear-gradient(rgba(243,236,219,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(243,236,219,.045) 1px,transparent 1px);background-size:60px 60px;background-position:center top}
+
+/* Tipografia: Playfair nos títulos, Hanken no corpo, Plex Mono nas etiquetas */
+h1,h2{letter-spacing:-.02em}
+h1 em,h2 em{font-style:italic;color:var(--gold)}
+.eyebrow,.hero h1 .h1-chave,.tag,.tag2,.pill,.cred-tag,.art-tag,.role,.faq-grupo,.cta-selo,.rot,.num,.sinais .n,.step .num,.sumario p,.leia li a span,.prog-top .marca,.indice .lbl{font-family:var(--mono);font-weight:500}
+.eyebrow,.hero h1 .h1-chave{letter-spacing:.16em}
+.brand{display:flex;align-items:center;gap:10px}
+.brand .estratos{flex:none}
+.brand .marca small{font-family:var(--mono);font-weight:500;letter-spacing:.12em}
+@media(max-width:400px){.brand .estratos{width:24px;height:auto}.brand .marca small{letter-spacing:.03em}}
+
+/* Botões: creme no escuro, verde no claro; latão só no fio */
+.btn,.btn-cab{border-radius:6px}
+.btn-gold,.btn-gold:hover{background:#F3ECDB;color:#0B1813;border:1px solid #CBA063}
+.btn-gold:hover{background:#FAF5E9}
+#metodologia .btn-primary{background:#F3ECDB;color:#0B1813}
+#metodologia .btn-primary:hover{background:#FAF5E9}
+#metodologia .btn-outline{color:#F3ECDB;border-color:rgba(243,236,219,.34)}
+#metodologia .btn-outline:hover{border-color:#CBA063;background:transparent}
+.pill,.tag,.cta-selo,.art-tag{border-radius:4px}
+
+/* Ícones e desenhos em traço fino */
+.ic-marca{color:var(--gold);display:block;margin-bottom:16px;flex:none}
+.ilu{display:block;max-width:100%;height:auto}
+
+/* ===== Página inicial ===== */
+body>.hero::after{display:none}
+body>.hero h1{color:var(--ink)}
+.hero h1 em{color:var(--gold)}
+body>.hero .lead{color:#B4BCAD}
+body>.hero .container{align-items:center}
+.hero-estratos{margin:0;min-width:0}
+.hero-estratos svg{display:block;width:100%;height:auto}
+.hero-estratos text{font-family:var(--serif);font-size:23px;font-weight:500}
+.hero-estratos figcaption{margin:22px auto 0;max-width:27rem;text-align:center;font-size:.95rem;line-height:1.55;color:#94A091}
+.js .hero-estratos .cm{opacity:0;animation:assenta .7s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(.25s + var(--i)*.16s)}
+@keyframes assenta{from{opacity:0;transform:translateY(-26px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.js .hero-estratos .cm{opacity:1;animation:none}}
+.porta{border-radius:6px;background:transparent;border-color:rgba(243,236,219,.3)}
+.porta b{color:#F3ECDB}.porta span{color:#B4BCAD}.porta i{color:#CBA063}
+.porta:hover{border-color:#CBA063}
+.porta-conflito{background:#F3ECDB;border-color:#F3ECDB}
+.porta-conflito b{color:#0B1813}.porta-conflito span{color:#46544A}.porta-conflito i{color:#7E5E27}
+.hero-trust{border-top-color:var(--fio-escuro)}
+.hero-trust img{border-color:#0B1813;box-shadow:0 0 0 1px #CBA063}
+@media(max-width:960px){.hero-estratos{order:6;margin:36px auto 0;max-width:520px;width:100%}}
+
+.reconhecimento{background:#F3ECDB}
+.sobre{background:#13271F}
+.sobre h2 em{color:#CBA063}
+.caso,.cred,.card,.art-card,.form-card,.calc{border-radius:6px}
+.custo{background:#E7DDC7}
+.custo .ilu{width:92px;margin-top:30px;color:#14231D}
+.calc{border-left-width:1px;border-top:2px solid var(--gold)}
+.frente::before{display:none}
+.frente h3{padding-right:0}
+.frente::after{background:var(--gold)}
+@supports (grid-template-rows:subgrid){@media(min-width:641px){.frentes .frente{grid-row:span 5}}}
+.steps-3::before{background:rgba(243,236,219,.2)}
+.steps-3::after{background:#CBA063}
+#metodologia .step .num{background:#0B1813;border-color:rgba(243,236,219,.34);color:#CBA063}
+#metodologia .step.on .num{background:#13271F;border-color:#CBA063;color:#CBA063;box-shadow:0 0 0 6px #0B1813}
+#metodologia .step:not(.on) h3{color:#B4BCAD}
+#metodologia .step b,#metodologia .metodo-nota b{color:#F3ECDB}
+#metodologia .cta-selo{background:transparent}
+.prova{background:#E7DDC7}
+.prova .cred{background:#F3ECDB}
+.artigos{background:#F3ECDB}
+section.faq{background:#FAF5E9}
+.contato{background:#F3ECDB}
+.form-card{border-top-width:2px}
+.footer .container{position:relative;z-index:1}
+.footer .brand .marca small{color:#CBA063}
+.footer::after{display:none}
+
+/* ===== Artigos ===== */
+.art-capa .in{max-width:1000px;margin:0 auto;padding:clamp(32px,5vw,60px) clamp(16px,4vw,24px);display:grid;grid-template-columns:minmax(0,1fr) minmax(120px,230px);gap:clamp(24px,5vw,64px);align-items:center}
+.art-capa a.volta{display:table;font-size:.85rem;font-weight:600;color:#94A091;margin-bottom:22px;padding:6px 0}
+.art-capa a.volta:hover{color:#F3ECDB}
+.art-capa .tag{background:transparent;border:1px solid #CBA063;color:#CBA063}
+.art-capa h1{margin-bottom:0;color:#F3ECDB}
+.art-capa .ilu{justify-self:center;width:100%;max-height:230px}
+.art-capa~.wrap{padding-top:8px}
+@media(max-width:680px){.art-capa .in{grid-template-columns:1fr;gap:26px}.art-capa .ilu{justify-self:start;width:auto;height:110px;order:-1}}
+@media print{.art-capa{background:#fff;color:#000}.art-capa h1{color:#000}.art-capa .ilu{display:none}}
+#metodologia .metodo-nota{color:#B4BCAD}
+
+/* ===== Landing de acordo de sócios: abertura escura, mapa de exemplo no claro ===== */
+#t-inicio>section.hero h1{color:#F3ECDB}
+#t-inicio>section.hero::before,#t-inicio>section.hero::after{display:none}
+#t-inicio>section.hero .lead,#t-inicio>section.hero p{color:#B4BCAD}
+#t-inicio>section.hero .eyebrow{color:#CBA063}
+#t-inicio>section.hero p b,#t-inicio>section.hero p a,#t-inicio>section.hero .link-sec{color:#F3ECDB}
+#t-inicio>section.hero .hero-fatos li{background:transparent;border-color:rgba(243,236,219,.24);color:#C3C7B8}
+#t-inicio .previa{--cream:#F3ECDB;--cream-2:#FAF5E9;--ink:#14231D;--muted:#5E6A5E;--line:#DED4BD;--green-800:#1E4435;--gold:#7E5E27;color:#14231D;border-radius:6px}
+#t-inicio>section.hero .previa p{color:#46544A}
+#t-inicio>section.hero .previa p b{color:#14231D}
+
+/* ===== Ajustes finos ===== */
+.custo .container>*{min-width:0}
+.custo,.prova{--gold:#74551F;--muted:#525E53}
+.prova-nota{color:#525E53}
+.card .meta,.art-card .meta,.card .meta span,.art-card .meta span,.art-meta,.art-meta span{color:#525E53}
+.form-card .req,.req{color:#74551F!important}
+/* Latão marca a palavra, não o fundo */
+.hero mark.mt{background:none;color:#CBA063;padding:0;box-shadow:none}
+.hero h1 mark.mt{font-style:italic}
+@media(max-width:340px){.cab .container,.header .container{gap:4px}.menu-toggle{padding:10px 2px;margin-left:0}.brand{gap:7px}.brand .marca small{font-size:.54rem;letter-spacing:0}.btn-cab{padding:8px}}
+@media(prefers-reduced-motion:reduce){.eyebrow::before{transform:none!important}}

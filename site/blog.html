@@ -18,22 +18,22 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{--cream:#F7F3EA;--cream-2:#FDFBF6;--ink:#1C2B22;--green-950:#122419;--green-900:#16301F;--green-800:#1E4230;--gold:#B2986B;--gold-light:#CDB88E;--muted:#68756D;--line:#E6E0D1;--serif:'Playfair Display',Georgia,serif;--sans:'Hanken Grotesk',sans-serif}
+:root{--cream:#F3ECDB;--cream-2:#FAF5E9;--ink:#14231D;--green-950:#0B1813;--green-900:#13271F;--green-800:#1E4435;--gold:#7E5E27;--gold-light:#CBA063;--muted:#5E6A5E;--line:#DED4BD;--serif:'Playfair Display',Georgia,serif;--sans:'Hanken Grotesk',sans-serif}
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
 img{max-width:100%;display:block}
 .container{max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,24px)}
-.header{position:sticky;top:0;z-index:50;background:rgba(247,243,234,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.header{position:sticky;top:0;z-index:50;background:rgba(243,236,219,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .header .container{display:flex;align-items:center;justify-content:space-between;height:68px}
 .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:1.25rem;color:var(--green-900)}
 .brand .uu{color:var(--gold)}
-.nav{display:flex;gap:28px;font-size:.92rem;font-weight:500;color:#42504a}
+.nav{display:flex;gap:28px;font-size:.92rem;font-weight:500;color:#3B4A41}
 .nav a:hover{color:var(--green-900)}
 .btn{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:.95rem;border-radius:8px;padding:13px 22px;border:1px solid transparent;transition:.2s}
-.btn-primary{background:var(--green-900);color:#F4EFE3}
+.btn-primary{background:var(--green-900);color:#F3ECDB}
 .btn-primary:hover{background:var(--green-800)}
 .header .btn{padding:10px 18px;font-size:.88rem}
 .hero{padding:72px 0 48px}
@@ -44,41 +44,41 @@ h1{font-family:var(--serif);font-size:clamp(2rem,4vw,3rem);font-weight:500;line-
 .lista{padding:24px 0 96px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,265px),1fr));gap:clamp(14px,2vw,22px)}
 .card{background:var(--cream-2);border:1px solid var(--line);border-radius:14px;padding:30px 28px;display:flex;flex-direction:column;transition:.25s}
-.card:hover{transform:translateY(-3px);box-shadow:0 18px 40px -24px rgba(28,43,34,.25)}
-.tag{align-self:flex-start;font-size:.72rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;background:#E9EFE7;color:var(--green-800);border-radius:99px;padding:4px 12px;margin-bottom:16px}
+.card:hover{transform:translateY(-3px);box-shadow:0 18px 40px -24px rgba(20,35,29,.25)}
+.tag{align-self:flex-start;font-size:.72rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;background:#E7DDC7;color:var(--green-800);border-radius:99px;padding:4px 12px;margin-bottom:16px}
 .card h2{font-family:var(--serif);font-size:1.25rem;font-weight:600;line-height:1.35;margin-bottom:10px}
 .card p{color:var(--muted);font-size:.93rem;flex:1}
-.meta{display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--line);margin-top:20px;padding-top:14px;font-size:.82rem;color:#8B958E}
+.meta{display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--line);margin-top:20px;padding-top:14px;font-size:.82rem;color:#6B7567}
 .meta b{font-weight:600;color:var(--green-800)}
-.cta{background:linear-gradient(160deg,var(--green-900),var(--green-950));border-radius:18px;padding:clamp(28px,5vw,48px) clamp(20px,4vw,40px);margin-top:64px;text-align:center;color:#EAE6D8}
-.cta h2{font-family:var(--serif);font-size:1.7rem;font-weight:500;color:#F7F3E7;margin-bottom:10px}
-.cta p{color:#AEBFB2;max-width:34rem;margin:0 auto 26px}
-.footer{background:var(--green-950);color:#9DB2A4;padding:32px 0;font-size:.85rem}
+.cta{background:linear-gradient(160deg,var(--green-900),var(--green-950));border-radius:18px;padding:clamp(28px,5vw,48px) clamp(20px,4vw,40px);margin-top:64px;text-align:center;color:#F3ECDB}
+.cta h2{font-family:var(--serif);font-size:1.7rem;font-weight:500;color:#F3ECDB;margin-bottom:10px}
+.cta p{color:#B4BCAD;max-width:34rem;margin:0 auto 26px}
+.footer{background:var(--green-950);color:#94A091;padding:32px 0;font-size:.85rem}
 .footer .container{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.footer a:hover{color:#F2EDDF;text-decoration:underline}
+.footer a:hover{color:#F3ECDB;text-decoration:underline}
 @media(max-width:680px){.nav{display:none}}
 .footer .social{display:flex;gap:14px;align-items:center}
-.footer .social a{display:inline-flex;align-items:center;gap:6px;color:#C9D6CC}
-.footer .social a:hover{color:#F2EDDF;text-decoration:none}
+.footer .social a{display:inline-flex;align-items:center;gap:6px;color:#C3C7B8}
+.footer .social a:hover{color:#F3ECDB;text-decoration:none}
 .footer .social span{font-size:.82rem}
 
 /* ===== Revisão 14/12: cabeçalho igual ao da página inicial ===== */
-.cab{position:sticky;top:0;z-index:50;background:rgba(247,243,234,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.cab{position:sticky;top:0;z-index:50;background:rgba(243,236,219,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .cab .container{max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,24px);display:flex;align-items:center;gap:24px;height:68px;position:relative}
 .cab .brand{display:flex;align-items:center;gap:10px;line-height:1.3;font-family:var(--serif);font-size:1.25rem;color:var(--green-900);white-space:nowrap;margin-right:auto}
 .cab .brand svg{flex:none}
 .cab .brand b{font-weight:500}
 .cab .brand .uu{color:var(--gold)}
-.cab .nav{display:flex;gap:28px;font-size:.92rem;font-weight:500;color:#42504a}
+.cab .nav{display:flex;gap:28px;font-size:.92rem;font-weight:500;color:#3B4A41}
 .cab .nav a:hover{color:var(--green-900)}
-.btn-cab{display:inline-flex;align-items:center;white-space:nowrap;font-family:var(--sans);font-weight:600;font-size:.88rem;line-height:1.2;border-radius:8px;padding:10px 18px;background:var(--green-900);color:#F4EFE3;transition:.2s}
+.btn-cab{display:inline-flex;align-items:center;white-space:nowrap;font-family:var(--sans);font-weight:600;font-size:.88rem;line-height:1.2;border-radius:8px;padding:10px 18px;background:var(--green-900);color:#F3ECDB;transition:.2s}
 .btn-cab:hover{background:var(--green-800)}
 .menu-toggle{display:none;background:none;border:0;cursor:pointer;padding:10px;margin-left:2px}
 .menu-toggle span{display:block;width:22px;height:2px;background:var(--green-900);margin:5px 0}
 @media(max-width:1080px){
   .cab .nav{display:none}
   .menu-toggle{display:block}
-  .cab .nav.open{display:flex;position:absolute;top:100%;left:0;right:0;background:var(--cream-2);flex-direction:column;gap:0;border-bottom:1px solid var(--line);padding:8px 0;box-shadow:0 20px 40px -30px rgba(18,36,25,.4)}
+  .cab .nav.open{display:flex;position:absolute;top:100%;left:0;right:0;background:var(--cream-2);flex-direction:column;gap:0;border-bottom:1px solid var(--line);padding:8px 0;box-shadow:0 20px 40px -30px rgba(11,24,19,.4)}
   .cab .nav.open a{padding:14px clamp(16px,4vw,24px);border-top:1px solid var(--line)}
   .cab .nav.open a:first-child{border-top:0}
 }
@@ -103,12 +103,13 @@ h1,h2{text-wrap:balance}
 </style>
 <script src="track.js?v=20261224a"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Blog", "name": "Artigos — Camila Conrad, Advocacia Patrimonial", "url": "https://protecaofamiliaempresa.com/blog.html", "inLanguage": "pt-BR", "author": {"@type": "Person", "name": "Camila Conrad"}, "blogPost": [{"@type": "BlogPosting", "headline": "O que acontece com a empresa no dia seguinte à morte de um sócio", "url": "https://protecaofamiliaempresa.com/artigo-morte-de-socio.html"}, {"@type": "BlogPosting", "headline": "Tema 1348 do STF: a imunidade do ITBI na integralização de capital", "url": "https://protecaofamiliaempresa.com/artigo-itbi-tema-1348.html"}, {"@type": "BlogPosting", "headline": "Holding familiar: proteção e eficiência em uma só estrutura", "url": "https://protecaofamiliaempresa.com/artigo-holding-familiar.html"}, {"@type": "BlogPosting", "headline": "Acordo de sócios: regras claras para a próxima geração", "url": "https://protecaofamiliaempresa.com/artigo-acordo-de-socios.html"}, {"@type": "BlogPosting", "headline": "Inventário é planejamento ou consequência?", "url": "https://protecaofamiliaempresa.com/artigo-inventario.html"}]}</script>
+<link rel="stylesheet" href="marca.css?v=20261224b">
 </head>
 <body>
 
 <header class="header cab">
   <div class="container">
-    <a href="index.html" class="brand" aria-label="Camila Conrad · Advocacia Patrimonial — início"><span class="marca"><b>Camila Conrad</b><small>Advocacia Patrimonial</small></span></a>
+    <a href="index.html" class="brand" aria-label="Camila Conrad · Advocacia Patrimonial — início"><svg class="estratos" width="30" height="22" viewBox="0 0 69 50" aria-hidden="true"><rect width="24" height="8" rx="4" fill="#14231D"/><rect y="14" width="39" height="8" rx="4" fill="#7E5E27"/><rect y="28" width="54" height="8" rx="4" fill="#14231D"/><rect y="42" width="69" height="8" rx="4" fill="#14231D"/></svg><span class="marca"><b>Camila Conrad</b><small>Advocacia Patrimonial</small></span></a>
     <nav class="nav" id="nav" aria-label="Navegação principal">
       <a href="acordo-de-socios" data-track="menu">Acordo de sócios</a>
       <a href="index.html#servicos">Serviços</a>
@@ -133,31 +134,31 @@ h1,h2{text-wrap:balance}
 <section class="lista">
   <div class="container">
     <div class="grid">
-      <a class="card" href="artigo-morte-de-socio.html">
+      <a class="card" href="artigo-morte-de-socio.html"><svg class="ic-marca" aria-hidden="true" width="44" height="44" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 8h24v26H20z"/><path d="M16 34h32l-3 8H19z"/><path d="M20 42l-3 16M44 42l3 16"/></svg>
         <span class="tag">Societário</span>
         <h2>O que acontece com a empresa no dia seguinte à morte de um sócio</h2>
         <p>Sem cláusula de sucessão no contrato social, quem decide é a lei: quotas liquidadas, administração travada e apuração de haveres. O que acontece na prática — e como prevenir.</p>
         <div class="meta"><span>Nov 2026 · 7 min</span><b>Ler artigo →</b></div>
       </a>
-      <a class="card" href="artigo-itbi-tema-1348.html">
+      <a class="card" href="artigo-itbi-tema-1348.html"><svg class="ic-marca" aria-hidden="true" width="44" height="44" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 50L50 14"/><circle cx="18" cy="18" r="6"/><circle cx="46" cy="46" r="6"/></svg>
         <span class="tag">Tributário</span>
         <h2>Tema 1348 do STF: a imunidade do ITBI na integralização de capital é incondicionada</h2>
         <p>O STF decidiu que a atividade imobiliária da empresa não afasta a imunidade quando o sócio transfere imóveis para o capital. O que muda nas holdings — e o que continua valendo.</p>
         <div class="meta"><span>Nov 2026 · 8 min</span><b>Ler artigo →</b></div>
       </a>
-      <a class="card" href="artigo-holding-familiar.html">
+      <a class="card" href="artigo-holding-familiar.html"><svg class="ic-marca" aria-hidden="true" width="44" height="44" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M32 10l24 11-24 11L8 21z"/><path d="M8 32l24 11 24-11"/><path d="M8 43l24 11 24-11"/></svg>
         <span class="tag">Holding</span>
         <h2>Holding familiar: proteção e eficiência em uma só estrutura</h2>
         <p>Como a holding organiza o patrimônio, separa riscos e simplifica a transmissão entre gerações — e quando ela não faz sentido.</p>
         <div class="meta"><span>Mai 2026 · 6 min</span><b>Ler artigo →</b></div>
       </a>
-      <a class="card" href="artigo-acordo-de-socios.html">
+      <a class="card" href="artigo-acordo-de-socios.html"><svg class="ic-marca" aria-hidden="true" width="44" height="44" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8h24l10 10v38H16z"/><path d="M40 8v10h10"/><path d="M22 28h20M22 36h20M22 44h12"/></svg>
         <span class="tag">Governança</span>
         <h2>Acordo de sócios: regras claras para a próxima geração</h2>
         <p>Definir papéis, entradas e saídas evita conflitos quando a empresa passa de mãos.</p>
         <div class="meta"><span>Abr 2026 · 4 min</span><b>Ler artigo →</b></div>
       </a>
-      <a class="card" href="artigo-inventario.html">
+      <a class="card" href="artigo-inventario.html"><svg class="ic-marca" aria-hidden="true" width="44" height="44" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h28M18 56h28"/><path d="M21 8c0 14 22 14 22 24S21 42 21 56"/><path d="M43 8c0 14-22 14-22 24s22 10 22 24"/><path d="M27 50h10"/></svg>
         <span class="tag">Sucessão</span>
         <h2>Inventário é planejamento ou consequência?</h2>
         <p>O inventário costuma ser a fatura de um planejamento que não aconteceu. Entenda como antecipar decisões protege a família.</p>
@@ -168,7 +169,7 @@ h1,h2{text-wrap:balance}
     <div class="cta">
       <h2>Quer saber onde estão os pontos cegos do seu patrimônio?</h2>
       <p>Responda o Diagnóstico 180: 30 perguntas, cerca de 8 minutos, gratuito e sigiloso. Ao final, você recebe o nível de risco de cada área e o relatório em PDF e, se quiser, agenda uma conversa de 20 minutos para revisar o resultado.</p>
-      <a class="btn btn-primary" style="background:#F2EDDF;color:var(--green-900)" href="diagnostico-180.html">Fazer o Diagnóstico 180</a>
+      <a class="btn btn-primary" style="background:#F3ECDB;color:var(--green-900)" href="diagnostico-180.html">Fazer o Diagnóstico 180</a>
     </div>
   </div>
 </section>

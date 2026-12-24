@@ -388,8 +388,8 @@
   var NIVEIS = [
     { min: 75, nome: 'Crítico',  cor: '#8A2E1F', texto: 'Há pontos que, se nada for feito, tendem a gerar perda patrimonial ou paralisação da empresa.' },
     { min: 50, nome: 'Alto',     cor: '#B0603C', texto: 'Há lacunas relevantes que merecem prioridade nos próximos meses.' },
-    { min: 25, nome: 'Moderado', cor: '#B2986B', texto: 'A base existe, mas há pontos de atenção que convém ajustar.' },
-    { min: 0,  nome: 'Baixo',    cor: '#1E4230', texto: 'O cenário informado está bem encaminhado; vale manter revisões periódicas.' }
+    { min: 25, nome: 'Moderado', cor: '#7E5E27', texto: 'A base existe, mas há pontos de atenção que convém ajustar.' },
+    { min: 0,  nome: 'Baixo',    cor: '#1E4435', texto: 'O cenário informado está bem encaminhado; vale manter revisões periódicas.' }
   ];
   function nivel(p) { for (var i = 0; i < NIVEIS.length; i++) if (p >= NIVEIS[i].min) return NIVEIS[i]; return NIVEIS[NIVEIS.length - 1]; }
 
