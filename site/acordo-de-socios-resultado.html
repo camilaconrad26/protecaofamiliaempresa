@@ -9,7 +9,7 @@
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <!-- A conversão deste diagnóstico é medida aqui -->
-<script src="track.js?v=20261212b"></script>
+<script src="track.js?v=20261224a"></script>
 <script>document.documentElement.className+=" js"</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -340,7 +340,7 @@ a{color:inherit}
   function track(n, p, fb) { try { if (window.ccTrack) ccTrack(n, p || {}, fb); } catch (e) {} }
   try {
     if (sessionStorage.getItem('das_conv') !== a.geradoEm) {
-      track('generate_lead', { form: 'acordo-socios', faixa: a.geral.faixaNome, risco: a.geral.risco }, 'Lead');
+      track('generate_lead', { form: 'acordo-socios' }, 'Lead');   /* sem nota nem faixa de risco: é dado sigiloso */
       sessionStorage.setItem('das_conv', a.geradoEm);
     }
   } catch (e) {}
@@ -622,7 +622,7 @@ a{color:inherit}
   }
   function baixarPdf(btn) {
     if (gerando) return; gerando = true;
-    track('acordo_socios_pdf', { faixa: a.geral.faixaNome });
+    track('acordo_socios_pdf');
     var txt = btn.innerHTML; btn.disabled = true; btn.innerHTML = 'Preparando o PDF…';
     contagem(function () { gerarPdf(btn, txt); });
   }

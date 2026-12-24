@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sua análise — Diagnóstico 180 · Continuum Capital</title>
+<title>Sua análise — Diagnóstico 180 · Camila Conrad · Advocacia Patrimonial</title>
 <meta name="robots" content="noindex">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2316301F'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='16' fill='%23CDB88E' text-anchor='middle'%3E%E2%88%9E%3C/text%3E%3C/svg%3E">
 <!-- Conversão do D180 é medida aqui -->
-<script src="track.js?v=20261212b"></script>
+<script src="track.js?v=20261224a"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -181,14 +181,17 @@ textarea:focus{outline:2px solid var(--green-800);outline-offset:1px}
   .wrap{padding:0;max-width:none}.rel{border:0;border-radius:0}
   *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
+/* Marca única */
+.brand .marca{display:flex;flex-direction:column;line-height:1.12}
+.brand .marca b{font-weight:500}
+.brand .marca small{font-family:var(--sans,'Hanken Grotesk',sans-serif);font-size:.6rem;font-weight:600;letter-spacing:.17em;text-transform:uppercase;color:var(--muted);margin-top:2px}
+@media(max-width:400px){.brand .marca b{font-size:.95rem}.brand .marca small{font-size:.52rem;letter-spacing:.07em}.header .container{gap:8px}.header .menu-toggle{padding:8px 4px;margin-left:0}}
+@media(max-width:340px){.topbar .in{padding:0 16px}.topbar .back,.topbar a.volta{font-size:.8rem}}
 </style>
 </head>
 <body>
 <header class="topbar"><div class="in">
-  <a class="brand" href="index.html" aria-label="Continuum Capital — voltar ao site">
-    <svg width="28" height="17" viewBox="0 0 40 22" fill="none" aria-hidden="true"><path d="M11 1C5.5 1 1 5.5 1 11s4.5 10 10 10c4 0 7-2 9-5.2M29 21c5.5 0 10-4.5 10-10S34.5 1 29 1c-4 0-7 2-9 5.2" stroke="#16301F" stroke-width="2.2" stroke-linecap="round"/></svg>
-    <b>Contin<span class="uu">uu</span>m Capital</b>
-  </a>
+  <a class="brand" href="index.html" aria-label="Camila Conrad · Advocacia Patrimonial — voltar ao site"><span class="marca"><b>Camila Conrad</b><small>Advocacia Patrimonial</small></span></a>
   <span class="pill">Diagnóstico 180</span>
 </div></header>
 
@@ -256,7 +259,7 @@ textarea:focus{outline:2px solid var(--green-800);outline-offset:1px}
   function track(n, p, fb) { try { if (window.ccTrack) ccTrack(n, p || {}, fb); } catch (e) {} }
   try {
     if (sessionStorage.getItem('d180_conv') !== a.geradoEm) {
-      track('generate_lead', { form: 'd180', faixa: a.geral.faixaNome, risco: a.geral.risco }, 'Lead');
+      track('generate_lead', { form: 'd180' }, 'Lead');   /* sem nota nem faixa de risco: é dado sigiloso */
       sessionStorage.setItem('d180_conv', a.geradoEm);
     }
   } catch (e) {}
@@ -395,7 +398,7 @@ textarea:focus{outline:2px solid var(--green-800);outline-offset:1px}
        '<p>Cada pergunta tem quatro alternativas, da situação mais frágil (1) à mais organizada (4). A nota de risco de cada área vai de 0 a 100: quanto mais respostas nas alternativas 1 e 2, maior o risco. "Não sei" conta como risco, porque o que não se sabe também é um ponto de atenção. "Não se aplica" fica fora do cálculo. Faixas: 0 a 30 risco baixo, 31 a 60 moderado, 61 a 100 alto.</p>' +
        '<p>Esta é uma leitura automática e informativa, gerada a partir das suas respostas. Não é parecer jurídico, não analisa documentos e não substitui a avaliação do caso concreto, que pode confirmar, reduzir ou ampliar os pontos indicados.</p>' +
        '<p><strong>Próximo passo:</strong> conversa de 20 minutos, sem custo · wa.me/' + WHATS + ' · contato@protecaofamiliaempresa.com</p></section>';
-  h += '<footer class="assin"><span><b>Camila Conrad</b> · Advogada · OAB/RS 114.654<br>Continuum Capital — Advocacia Patrimonial</span><span>Relatório sigiloso, gerado para uso pessoal' + (a.nome ? ' de ' + esc(a.nome) : '') + '.</span></footer>';
+  h += '<footer class="assin"><span><b>Camila Conrad · Advocacia Patrimonial</b><br>Advogada · OAB/RS 114.654</span><span>Relatório sigiloso, gerado para uso pessoal' + (a.nome ? ' de ' + esc(a.nome) : '') + '.</span></footer>';
 
   var rel = document.getElementById('relatorio');
   rel.innerHTML = h;
@@ -473,7 +476,7 @@ textarea:focus{outline:2px solid var(--green-800);outline-offset:1px}
   }
   function baixarPdf(btn) {
     if (gerando) return; gerando = true;
-    track('d180_pdf', { faixa: a.geral.faixaNome });
+    track('d180_pdf');
     var txt = btn.innerHTML; btn.disabled = true; btn.innerHTML = 'Preparando o PDF…';
     contagem(btn, function () { gerarPdf(btn, txt); });
   }
@@ -567,6 +570,6 @@ textarea:focus{outline:2px solid var(--green-800);outline-offset:1px}
   Array.prototype.forEach.call(document.querySelectorAll('.js-pdf'), function (b) { b.addEventListener('click', function () { baixarPdf(b); }); });
 })();
 </script>
-<p class="no-print" style="max-width:760px;margin:0 auto;padding:10px 20px 36px;font-size:.78rem;line-height:1.6;color:#68756D;text-align:center">Continuum Capital — Advocacia Patrimonial · Responsável técnica: Camila Conrad · Advogada · OAB/RS 114.654</p>
+<p class="no-print" style="max-width:760px;margin:0 auto;padding:10px 20px 36px;font-size:.78rem;line-height:1.6;color:#68756D;text-align:center">Camila Conrad · Advocacia Patrimonial · Responsável técnica: Camila Conrad · Advogada · OAB/RS 114.654</p>
 </body>
 </html>

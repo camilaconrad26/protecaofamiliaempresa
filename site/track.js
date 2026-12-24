@@ -1,4 +1,4 @@
-/* Continuum Capital — métricas de conversão (GA4 + Meta Pixel)
+/* Camila Conrad · Advocacia Patrimonial — métricas de conversão (GA4 + Meta Pixel)
    COMO ATIVAR: preencha os IDs abaixo e suba este arquivo de novo.
    - GA4: analytics.google.com → Administrador → Fluxos de dados → "ID da métrica" (G-XXXXXXX)
    - Meta Pixel: business.facebook.com → Gerenciador de Eventos → ID do conjunto de dados (só números)
@@ -6,6 +6,26 @@
 (function () {
   var GA4_ID = 'G-WMVZ0VMGXD';      // ex.: 'G-AB12CD34EF'
   var PIXEL_ID = '4517101465268499';    // ex.: '123456789012345'
+
+  /* Escolha da pessoa na política de privacidade: desliga GA4 e Pixel neste navegador. */
+  function desligada() { try { return localStorage.getItem('cc_sem_medicao') === '1'; } catch (e) { return false; } }
+  window.ccMedicao = {
+    desligada: desligada,
+    definir: function (off) {
+      try {
+        if (off) localStorage.setItem('cc_sem_medicao', '1'); else localStorage.removeItem('cc_sem_medicao');
+        if (off) document.cookie.split(';').forEach(function (c) {
+          var n = c.split('=')[0].trim();
+          if (!/^(_ga|_fbp|_fbc|_gcl)/.test(n)) return;
+          ['', ';domain=' + location.hostname, ';domain=.' + location.hostname.replace(/^www\./, '')].forEach(function (d) {
+            document.cookie = n + '=;path=/;expires=Thu, 01 Jan 1970 00:00:00 GMT' + d;
+          });
+        });
+        return desligada() === off;
+      } catch (e) { return false; }
+    }
+  };
+  if (desligada()) { GA4_ID = ''; PIXEL_ID = ''; }
 
   window.dataLayer = window.dataLayer || [];
   window.gtag = window.gtag || function () { dataLayer.push(arguments); };

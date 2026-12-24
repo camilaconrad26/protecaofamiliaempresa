@@ -1,4 +1,4 @@
-/* Continuum Capital — Diagnóstico 180: motor da Análise de Riscos por eixo
+/* Camila Conrad · Advocacia Patrimonial — Diagnóstico 180: motor da Análise de Riscos por eixo
    -----------------------------------------------------------------------
    Lê as respostas do formulário (o mesmo objeto que o crm.js monta em coletar())
    e devolve, para cada eixo — Empresarial, Família, Societário e Governança —

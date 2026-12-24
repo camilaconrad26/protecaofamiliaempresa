@@ -4,16 +4,16 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Planejamento sucessório e holding familiar | Camila Conrad</title>
-<meta name="description" content="Advogada de planejamento patrimonial, sucessório e societário: holding familiar, acordo de sócios e sucessão. Atendimento on-line em todo o Brasil.">
+<title>Acordo de sócios, sucessão e holding familiar | Camila Conrad</title>
+<meta name="description" content="Advogada para sócios e famílias empresárias: acordo de sócios, conflito societário, sucessão e holding familiar. Atendimento on-line em todo o Brasil.">
 <link rel="canonical" href="https://protecaofamiliaempresa.com/">
 
 <!-- Open Graph (prévia bonita no WhatsApp/LinkedIn) -->
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="Camila Conrad — Advocacia Patrimonial">
-<meta property="og:title" content="O patrimônio cresce. A estrutura precisa acompanhar.">
-<meta property="og:description" content="Planejamento patrimonial, sucessório e societário para família e empresa: proteger o que foi construído e preparar a continuidade do negócio.">
+<meta property="og:title" content="A empresa cresceu. As regras entre sócios precisam acompanhar.">
+<meta property="og:description" content="Acordo de sócios, sucessão e holding para sócios e famílias empresárias.">
 <meta property="og:url" content="https://protecaofamiliaempresa.com/">
 <meta property="og:image" content="https://protecaofamiliaempresa.com/camila-conrad.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -29,7 +29,7 @@
   "@context": "https://schema.org",
   "@type": ["LegalService","ProfessionalService"],
   "name": "Camila Conrad — Advocacia Patrimonial",
-  "alternateName": "Continuum Capital",
+  "alternateName": "Camila Conrad Advocacia",
   "image": "https://protecaofamiliaempresa.com/camila-conrad.jpg",
   "sameAs": ["https://www.instagram.com/camilaconradadvogada/", "https://www.linkedin.com/in/camila-conrad"],
   "url": "https://protecaofamiliaempresa.com/",
@@ -38,12 +38,12 @@
   "description": "Planejamento patrimonial, sucessório e societário para família e empresa.",
   "founder": { "@type": "Person", "name": "Camila Conrad", "sameAs": ["https://www.instagram.com/camilaconradadvogada/", "https://www.linkedin.com/in/camila-conrad"], "jobTitle": "Advogada — OAB/RS 114.654", "image": "https://protecaofamiliaempresa.com/camila-conrad.jpg" },
   "areaServed": "BR",
-  "knowsAbout": ["Holding familiar", "Planejamento sucessório", "Governança familiar", "Proteção patrimonial", "Contratos estratégicos"]
+  "knowsAbout": ["Acordo de sócios", "Holding familiar", "Planejamento sucessório", "Governança familiar", "Proteção patrimonial", "Contratos estratégicos"]
 }
 </script>
 
 <!-- Métricas (GA4 + Meta Pixel): configure os IDs dentro de track.js -->
-<script src="track.js?v=20261105b"></script>
+<script src="track.js?v=20261224a"></script>
 
 <script>document.documentElement.classList.add('js')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -459,7 +459,6 @@ body::before{content:"";position:fixed;inset:0;z-index:100;pointer-events:none;o
 .footer{position:relative;overflow:hidden}
 .footer-lema{font-family:var(--serif);font-style:italic;font-size:clamp(1.4rem,3vw,2rem);color:#E9E3D2;margin-bottom:44px;padding-bottom:36px;border-bottom:1px solid var(--panel-line)}
 .footer-lema span{color:var(--gold-light)}
-.footer::after{content:"∞";position:absolute;right:-30px;bottom:-120px;font-family:var(--serif);font-size:420px;line-height:1;color:rgba(205,184,142,.04);pointer-events:none}
 
 /* WhatsApp flutuante: anel de latão */
 .wa-float{background:var(--green-900);box-shadow:0 0 0 1px rgba(205,184,142,.55),0 14px 30px -12px rgba(0,0,0,.5)}
@@ -566,7 +565,6 @@ body::before{content:"";position:fixed;inset:0;z-index:100;pointer-events:none;o
   .faq summary{font-size:1.02rem;padding:6px 0}
   .faq details{padding:16px 0}
   .footer-lema{margin-bottom:32px;padding-bottom:28px}
-  .footer::after{font-size:260px;bottom:-70px}
   .footer-bottom{flex-direction:column}
   .caso{padding:22px 20px}
   .read-bar{height:2px}
@@ -742,27 +740,48 @@ h2{text-wrap:balance}
 /* Card de governança: dois links na mesma faixa do card (14/12/2026) */
 .frente-links{display:flex;flex-wrap:wrap;align-items:flex-start;gap:0 20px;justify-self:start;align-self:start}
 .frente-link-diag{color:var(--green-900)}
+/* Marca única */
+.brand .marca{display:flex;flex-direction:column;line-height:1.12}
+.brand .marca b{font-weight:500}
+.brand .marca small{font-family:var(--sans,'Hanken Grotesk',sans-serif);font-size:.6rem;font-weight:600;letter-spacing:.17em;text-transform:uppercase;color:var(--muted);margin-top:2px}
+@media(max-width:400px){.brand .marca b{font-size:.95rem}.brand .marca small{font-size:.52rem;letter-spacing:.07em}.header .container{gap:8px}.header .menu-toggle{padding:8px 4px;margin-left:0}}
+@media(max-width:340px){.topbar .in{padding:0 16px}.topbar .back,.topbar a.volta{font-size:.8rem}}
+.footer .brand .marca small{color:var(--gold-light)}
+/* Primeira tela: uma porta por perfil */
+.portas{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:28px;max-width:36rem}
+.porta{display:flex;flex-direction:column;gap:8px;padding:20px;background:var(--cream-2);border:1px solid #CFC8B4;border-radius:12px;transition:border-color .2s,transform .2s,box-shadow .2s}
+.porta:hover{border-color:var(--green-900);transform:translateY(-2px);box-shadow:0 18px 36px -26px rgba(18,36,25,.5)}
+.porta:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.porta b{font-family:var(--serif);font-weight:500;font-size:1.25rem;line-height:1.25;color:var(--green-900)}
+.porta span{font-size:.92rem;line-height:1.5;color:#57645d}
+.porta i{font-style:normal;font-weight:600;font-size:.95rem;color:var(--green-800);margin-top:auto;padding-top:6px}
+.porta-conflito{background:var(--green-900);border-color:var(--green-900)}
+.porta-conflito b{color:#F4EFE3}.porta-conflito span{color:#C3D2C7}.porta-conflito i{color:var(--gold-light)}
+.custo .container{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,56px);align-items:center}
+.custo h2{font-family:var(--serif);font-weight:500;font-size:clamp(1.8rem,3.2vw,2.5rem);line-height:1.18}
+.custo-txt{margin-top:16px;color:#57645d;max-width:30rem}
+.custo .calc{max-width:none;margin:0}
+@media(min-width:961px){.hero{padding-top:52px}.hero h1{font-size:clamp(2.4rem,3.75vw,3.2rem)}.hero-card{margin-top:0}}
+@media(max-width:960px){.portas{order:4;max-width:none}.hero-trust{order:5}.hero-card{order:6;margin:36px 0 0!important}.custo .container{grid-template-columns:1fr}}
+@media(max-width:560px){.portas{grid-template-columns:1fr;gap:10px;margin-top:4px}.porta{padding:16px 18px;gap:4px}.porta b{font-size:1.15rem}}
 </style>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"O Diagnóstico 180 é realmente gratuito? O que está incluído?","acceptedAnswer":{"@type":"Answer","text":"Sim, é gratuito e sem compromisso. São 30 perguntas de múltipla escolha, uma por tela, em 5 blocos (abertura, empresarial, família, societário e governança), respondidas on-line em cerca de 8 minutos. Os dados de contato só são pedidos no final. Ao concluir, você vê na hora o nível de risco de cada área (empresa, família, sociedade e governança), em linguagem simples, com o que cada risco significa na prática, e baixa o relatório completo em PDF. Depois, em uma conversa confidencial de até 20 minutos, eu reviso o resultado e apresento o mapeamento das principais vulnerabilidades jurídicas do seu cenário e as prioridades de ação. Sem letras miúdas e sem pacote fechado: o que você recebe nessa etapa é a leitura do seu caso, não uma proposta comercial. Se fizer sentido seguir, o passo seguinte é a viabilidade estratégica, que já faz parte do Planejamento 360 e é contratada à parte."}},{"@type":"Question","name":"Preciso ter um patrimônio grande para fazer planejamento?","acceptedAnswer":{"@type":"Answer","text":"Não. Famílias com imóveis, uma empresa ou investimentos já enfrentam custo e demora de inventário e riscos societários. A conversa inicial serve justamente para entender se, e o que, faz sentido no seu caso."}},{"@type":"Question","name":"Qual é o momento certo de começar?","acceptedAnswer":{"@type":"Answer","text":"O melhor momento é enquanto você está no comando: com saúde, lucidez e liberdade para decidir. O planejamento feito em vida permite escolher as regras, ouvir a família e testar a estrutura com calma. Depois de uma morte ou de uma incapacidade, quem decide é a lei, por meio de inventário, curatela ou partilha, e nem sempre do jeito que você gostaria. Alguns momentos costumam acelerar essa conversa: o crescimento da empresa, a entrada dos filhos no negócio, um casamento ou divórcio na família, uma venda ou aquisição relevante. Mesmo assim, não é preciso esperar um desses eventos para começar."}},{"@type":"Question","name":"Holding familiar serve para mim?","acceptedAnswer":{"@type":"Answer","text":"Depende do tipo de bens, da renda que geram, do regime de bens e dos objetivos da família. A holding é uma ferramenta, não um fim — às vezes um testamento, um pacto ou um acordo de sócios bem feito resolve sem ela."}},{"@type":"Question","name":"Holding ainda vale a pena depois da reforma tributária?","acceptedAnswer":{"@type":"Answer","text":"Depende do caso, e é justamente isso que a análise prévia responde. A Reforma Tributária (EC 132/2023) tornou obrigatória a progressividade do ITCMD nos estados, e a forma de avaliar as quotas transmitidas vem recebendo mais atenção do Fisco. A holding continua sendo um instrumento útil para organizar a gestão, a sucessão e as regras entre herdeiros. Ela não é uma solução universal, e em alguns casos doações com cláusulas, testamento ou ajustes no contrato social são mais adequados. Por isso o trabalho começa pelo diagnóstico, e não pela estrutura pronta."}},{"@type":"Question","name":"Vou perder o controle dos meus bens?","acceptedAnswer":{"@type":"Answer","text":"Não necessariamente. Um planejamento bem desenhado transmite a propriedade e mantém com você a administração. O instrumento mais comum é a doação com reserva de usufruto: você continua administrando os bens e recebendo os rendimentos enquanto viver. Também é possível incluir cláusulas que protegem o patrimônio doado, como a incomunicabilidade (o bem não entra na partilha de um eventual divórcio do herdeiro), a inalienabilidade e a reversão. Em empresas e holdings, o contrato social e o acordo de sócios podem definir quem administra e como as decisões são tomadas. Como cada família tem uma realidade, essas escolhas são analisadas caso a caso na viabilidade estratégica."}},{"@type":"Question","name":"Meu contador ou meu testamento já não resolvem?","acceptedAnswer":{"@type":"Answer","text":"Cada um resolve uma parte. O contador cuida da rotina contábil e tributária, e o trabalho dele é essencial. O planejamento sucessório e societário, porém, envolve direito de família, regras de herança e a estrutura jurídica da empresa. O testamento, por sua vez, só alcança a parte disponível do patrimônio e não dispensa o inventário. O seguro de vida dá liquidez à família, mas não organiza a empresa nem a sucessão. O planejamento integra essas peças, sempre em conjunto com o contador e os demais profissionais que já acompanham a família."}},{"@type":"Question","name":"Como funciona a contratação?","acceptedAnswer":{"@type":"Answer","text":"Depois da conversa inicial, apresento a proposta da viabilidade estratégica, que é contratada à parte e termina com um parecer. Com ele em mãos, você decide se quer seguir para a implementação, que tem escopo e honorários próprios."}},{"@type":"Question","name":"Por que a viabilidade estratégica é contratada separadamente?","acceptedAnswer":{"@type":"Answer","text":"Porque é nela que se decide o que faz sentido para a sua família, antes de qualquer custo de implementação. Nessa etapa há análise documental, levantamento de riscos, comparação de alternativas e um parecer técnico-jurídico entregue a você. O parecer tem valor próprio: mostra o cenário atual, os pontos de atenção e os caminhos possíveis. Com ele em mãos, você decide se, quando e com quem quer seguir para a implementação. Nada obriga a contratar a etapa seguinte."}},{"@type":"Question","name":"O atendimento é presencial ou on-line?","acceptedAnswer":{"@type":"Answer","text":"On-line, para famílias e empresários de todo o Brasil, com reuniões por vídeo e assinatura digital. Quando necessário, coordeno cartórios e órgãos locais em cada estado."}},{"@type":"Question","name":"Minhas informações ficam protegidas?","acceptedAnswer":{"@type":"Answer","text":"Sim. Tudo o que você compartilha é protegido pelo sigilo profissional previsto no Estatuto da Advocacia e pela LGPD."}}]}
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"O Diagnóstico 180 é realmente gratuito? O que está incluído?","acceptedAnswer":{"@type":"Answer","text":"Sim, é gratuito e sem compromisso. São 30 perguntas de múltipla escolha, uma por tela, em 5 blocos (abertura, empresarial, família, societário e governança), respondidas on-line em cerca de 8 minutos. Os dados de contato só são pedidos no final. Ao concluir, você vê na hora o nível de risco de cada área (empresa, família, sociedade e governança), em linguagem simples, com o que cada risco significa na prática, e baixa o relatório completo em PDF. Depois, em uma conversa confidencial de até 20 minutos, eu reviso o resultado e apresento o mapeamento das principais vulnerabilidades jurídicas do seu cenário e as prioridades de ação. Sem letras miúdas e sem pacote fechado: o que você recebe nessa etapa é a leitura do seu caso, não uma proposta comercial. Se fizer sentido seguir, o passo seguinte é a viabilidade estratégica, que já faz parte do Planejamento 360 e é contratada à parte."}},{"@type":"Question","name":"Preciso ter um patrimônio grande para fazer planejamento?","acceptedAnswer":{"@type":"Answer","text":"Não. Famílias com imóveis, uma empresa ou investimentos já enfrentam custo e demora de inventário e riscos societários. A conversa inicial serve justamente para entender se, e o que, faz sentido no seu caso."}},{"@type":"Question","name":"Qual é o momento certo de começar?","acceptedAnswer":{"@type":"Answer","text":"O melhor momento é enquanto você está no comando: com saúde, lucidez e liberdade para decidir. O planejamento feito em vida permite escolher as regras, ouvir a família e testar a estrutura com calma. Depois de uma morte ou de uma incapacidade, quem decide é a lei, por meio de inventário, curatela ou partilha, e nem sempre do jeito que você gostaria. Alguns momentos costumam acelerar essa conversa: o crescimento da empresa, a entrada dos filhos no negócio, um casamento ou divórcio na família, uma venda ou aquisição relevante. Mesmo assim, não é preciso esperar um desses eventos para começar."}},{"@type":"Question","name":"Já estou em conflito com o meu sócio. Por onde começo?","acceptedAnswer":{"@type":"Answer","text":"Pela conversa, e não pelo diagnóstico. Escreva pelo WhatsApp ou pelo formulário e conte em poucas linhas a situação, sem enviar documentos nessa primeira mensagem. O contrato social e um eventual acordo de sócios são o ponto de partida da análise, por isso é bom localizá-los. Antes de assinar, retirar-se da empresa ou responder a uma notificação, procure orientação."}},{"@type":"Question","name":"Holding familiar serve para mim?","acceptedAnswer":{"@type":"Answer","text":"Depende do tipo de bens, da renda que geram, do regime de bens e dos objetivos da família. A holding é uma ferramenta, não um fim — às vezes um testamento, um pacto ou um acordo de sócios bem feito resolve sem ela."}},{"@type":"Question","name":"Holding ainda vale a pena depois da reforma tributária?","acceptedAnswer":{"@type":"Answer","text":"Depende do caso, e é justamente isso que a análise prévia responde. A Reforma Tributária (EC 132/2023) tornou obrigatória a progressividade do ITCMD nos estados, e a forma de avaliar as quotas transmitidas vem recebendo mais atenção do Fisco. A holding continua sendo um instrumento útil para organizar a gestão, a sucessão e as regras entre herdeiros. Ela não é uma solução universal, e em alguns casos doações com cláusulas, testamento ou ajustes no contrato social são mais adequados. Por isso o trabalho começa pelo diagnóstico, e não pela estrutura pronta."}},{"@type":"Question","name":"Vou perder o controle dos meus bens?","acceptedAnswer":{"@type":"Answer","text":"Não necessariamente. Um planejamento bem desenhado transmite a propriedade e mantém com você a administração. O instrumento mais comum é a doação com reserva de usufruto: você continua administrando os bens e recebendo os rendimentos enquanto viver. Também é possível incluir cláusulas que protegem o patrimônio doado, como a incomunicabilidade (o bem não entra na partilha de um eventual divórcio do herdeiro), a inalienabilidade e a reversão. Em empresas e holdings, o contrato social e o acordo de sócios podem definir quem administra e como as decisões são tomadas. Como cada família tem uma realidade, essas escolhas são analisadas caso a caso na viabilidade estratégica."}},{"@type":"Question","name":"Meu contador ou meu testamento já não resolvem?","acceptedAnswer":{"@type":"Answer","text":"Cada um resolve uma parte. O contador cuida da rotina contábil e tributária, e o trabalho dele é essencial. O planejamento sucessório e societário, porém, envolve direito de família, regras de herança e a estrutura jurídica da empresa. O testamento, por sua vez, só alcança a parte disponível do patrimônio e não dispensa o inventário. O seguro de vida dá liquidez à família, mas não organiza a empresa nem a sucessão. O planejamento integra essas peças, sempre em conjunto com o contador e os demais profissionais que já acompanham a família."}},{"@type":"Question","name":"Como funciona a contratação?","acceptedAnswer":{"@type":"Answer","text":"Depois da conversa inicial, apresento a proposta da viabilidade estratégica, que é contratada à parte e termina com um parecer. Com ele em mãos, você decide se quer seguir para a implementação, que tem escopo e honorários próprios."}},{"@type":"Question","name":"Por que a viabilidade estratégica é contratada separadamente?","acceptedAnswer":{"@type":"Answer","text":"Porque é nela que se decide o que faz sentido para a sua família, antes de qualquer custo de implementação. Nessa etapa há análise documental, levantamento de riscos, comparação de alternativas e um parecer técnico-jurídico entregue a você. O parecer tem valor próprio: mostra o cenário atual, os pontos de atenção e os caminhos possíveis. Com ele em mãos, você decide se, quando e com quem quer seguir para a implementação. Nada obriga a contratar a etapa seguinte."}},{"@type":"Question","name":"O atendimento é presencial ou on-line?","acceptedAnswer":{"@type":"Answer","text":"On-line, para famílias e empresários de todo o Brasil, com reuniões por vídeo e assinatura digital. Quando necessário, coordeno cartórios e órgãos locais em cada estado."}},{"@type":"Question","name":"Minhas informações ficam protegidas?","acceptedAnswer":{"@type":"Answer","text":"Sim. Tudo o que você compartilha é protegido pelo sigilo profissional previsto no Estatuto da Advocacia e pela LGPD."}}]}
 </script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Camila Conrad — Advocacia Patrimonial", "alternateName": ["Camila Conrad Advocacia", "Continuum Capital"], "url": "https://protecaofamiliaempresa.com/", "inLanguage": "pt-BR"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Camila Conrad — Advocacia Patrimonial", "alternateName": "Camila Conrad Advocacia", "url": "https://protecaofamiliaempresa.com/", "inLanguage": "pt-BR"}</script>
 </head>
 <body id="top">
 <div class="read-bar" aria-hidden="true"></div>
 
 <header class="header">
   <div class="container">
-    <a href="#top" class="brand" aria-label="Continuum Capital — início">
-      <svg width="30" height="18" viewBox="0 0 40 22" fill="none" aria-hidden="true"><path d="M11 1C5.5 1 1 5.5 1 11s4.5 10 10 10c4 0 7-2 9-5.2M29 21c5.5 0 10-4.5 10-10S34.5 1 29 1c-4 0-7 2-9 5.2" stroke="#16301F" stroke-width="2.2" stroke-linecap="round"/></svg>
-      <b>Contin<span class="uu">uu</span>m Capital</b>
-    </a>
+    <a href="#top" class="brand" aria-label="Camila Conrad · Advocacia Patrimonial — início"><span class="marca"><b>Camila Conrad</b><small>Advocacia Patrimonial</small></span></a>
     <nav class="nav" id="nav" aria-label="Navegação principal">
+      <a href="acordo-de-socios" data-track="menu">Acordo de sócios</a>
       <a href="#servicos">Serviços</a>
       <a href="#metodologia">Metodologia</a>
       <a href="#sobre">Diferencial</a>
       <a href="blog.html">Artigos</a>
-      <a href="diagnostico-180.html">Diagnóstico 180</a>
       <a href="#contato">Contato</a>
     </nav>
     <a class="btn btn-primary" href="diagnostico-180.html" data-track="header"><span class="so-desktop">Fazer o&nbsp;</span>Diagnóstico 180</a>
@@ -774,29 +793,20 @@ h2{text-wrap:balance}
 <section class="hero">
   <div class="container">
     <div>
-      <h1><span class="eyebrow h1-chave">Planejamento sucessório e holding · Família e empresa</span><span class="ln" style="--d:.05s">O patrimônio cresce.</span> <span class="ln" style="--d:.2s">A estrutura precisa</span> <span class="ln" style="--d:.35s"><em>acompanhar</em>.</span></h1>
-      <p class="lead">Planejamento patrimonial, sucessório e societário para família e empresa: proteger o que foi construído e preparar a continuidade do negócio.</p>
-      <div class="calc" id="calc">
-        <label class="calc-lbl" for="calcVal">Quanto pode custar a transmissão do <em>seu</em> patrimônio?</label>
-        <div class="calc-row">
-          <span class="calc-pre">R$</span>
-          <input id="calcVal" type="text" inputmode="numeric" autocomplete="off" placeholder="ex.: 3.000.000" aria-describedby="calcOut">
-        </div>
-        <div class="calc-chips" role="group" aria-label="Valores de exemplo">
-          <button type="button" data-v="1000000">R$ 1 mi</button><button type="button" data-v="3000000">R$ 3 mi</button><button type="button" data-v="10000000">R$ 10 mi</button>
-        </div>
-        <p class="calc-out" id="calcOut" aria-live="polite">Sem estrutura, a transmissão pode consumir <b>de 10% a 20% do valor</b> entre ITCMD, custas, taxas e honorários. Planejar antes permite conhecer esses custos e prazos com antecedência.</p>
-        <a class="calc-link" href="https://simulador.protecaofamiliaempresa.com/" target="_blank" rel="noopener" data-track="hero-simulador">Fazer a simulação completa no Simulador &rarr;</a>
-        <p class="calc-nota">Estimativa geral, só para referência. Não usa nem guarda os dados digitados.</p>
+      <h1><span class="eyebrow h1-chave">Acordo de sócios · Sucessão · Holding</span><span class="ln" style="--d:.05s">A empresa cresceu.</span> <span class="ln" style="--d:.2s">As regras entre <em>sócios</em></span> <span class="ln" style="--d:.35s">precisam acompanhar.</span></h1>
+      <p class="lead">Quem decide, como um sócio sai e o que acontece com as quotas em um divórcio ou falecimento. Trabalho jurídico para sócios e famílias empresárias.</p>
+      <div class="portas">
+        <a class="porta porta-conflito" href="https://wa.me/5551998635168?text=Ol%C3%A1%2C%20Dra.%20Camila!%20Vim%20pelo%20site.%20J%C3%A1%20existe%20um%20conflito%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener" data-track="hero-conflito">
+          <b>Já existe um conflito</b>
+          <span>Impasse entre sócios, saída contestada, divórcio ou inventário com empresa.</span>
+          <i>Conversar agora &rarr;</i>
+        </a>
+        <a class="porta" href="diagnostico-180.html" data-track="hero-d180">
+          <b>Quero prevenir</b>
+          <span>30 perguntas, cerca de 8 minutos. Risco por área e relatório em PDF.</span>
+          <i>Fazer o Diagnóstico 180 &rarr;</i>
+        </a>
       </div>
-      <div class="hero-ctas">
-        <a class="btn btn-primary btn-arrow" href="diagnostico-180.html" data-track="hero-d180">Fazer o Diagnóstico 180</a>
-        <a class="btn btn-outline" href="#metodologia" data-track="hero">Conheça minha metodologia</a>
-      </div>
-      <div class="d180-chips" aria-label="Como é o Diagnóstico 180">
-        <span>30 perguntas</span><span>cerca de 8 minutos</span><span>on-line e sigiloso</span><span>risco por área</span><span>relatório em PDF</span>
-      </div>
-      <p class="hero-path">O <b>Diagnóstico 180</b> mostra na hora o nível de risco da empresa, da família, da sociedade e da governança. Depois, se quiser, revisamos o resultado em 20 minutos, <b>sem custo e sem compromisso</b>. Prefere falar direto? <a href="#contato" data-track="hero-alt">Solicite a conversa inicial</a>.</p>
       <div class="hero-trust">
         <img src="camila-conrad.jpg?v=2" alt="Camila Conrad" width="46" height="46">
         <div><b>Camila Conrad · OAB/RS 114.654</b><span>Advogada patrimonial · Atendimento on-line em todo o Brasil</span></div>
@@ -838,7 +848,7 @@ h2{text-wrap:balance}
     </div>
     <ul class="sinais">
       <li role="checkbox" aria-checked="false" tabindex="0"><span class="n">01</span><p>A empresa depende excessivamente de uma pessoa para funcionar.</p></li>
-      <li role="checkbox" aria-checked="false" tabindex="0"><span class="n">02</span><p>Decisões familiares interferem nas decisões societárias.</p></li>
+      <li role="checkbox" aria-checked="false" tabindex="0"><span class="n">02</span><p>As regras entre os sócios foram combinadas de boca, e nada está escrito.</p></li>
       <li role="checkbox" aria-checked="false" tabindex="0"><span class="n">03</span><p>O patrimônio cresceu, mas não existe um planejamento sucessório estruturado.</p></li>
       <li role="checkbox" aria-checked="false" tabindex="0"><span class="n">04</span><p>Já não está claro o que está no seu nome, o que está no nome da empresa e o que é da família.</p></li>
     </ul>
@@ -877,14 +887,44 @@ h2{text-wrap:balance}
   </div>
 </section>
 
+<!-- ================= CUSTO DA TRANSMISSÃO ================= -->
+<section id="custo" class="custo">
+  <div class="container">
+    <div>
+      <p class="eyebrow">Custo da sucessão</p>
+      <h2>Quanto a sua família pagaria hoje?</h2>
+      <p class="custo-txt">Informe um valor aproximado do patrimônio e veja uma faixa de custo da transmissão sem planejamento.</p>
+    </div>
+    <div class="calc" id="calc">
+      <label class="calc-lbl" for="calcVal">Quanto pode custar a transmissão do <em>seu</em> patrimônio?</label>
+      <div class="calc-row">
+        <span class="calc-pre">R$</span>
+        <input id="calcVal" type="text" inputmode="numeric" autocomplete="off" placeholder="ex.: 3.000.000" aria-describedby="calcOut">
+      </div>
+      <div class="calc-chips" role="group" aria-label="Valores de exemplo">
+        <button type="button" data-v="1000000">R$ 1 mi</button><button type="button" data-v="3000000">R$ 3 mi</button><button type="button" data-v="10000000">R$ 10 mi</button>
+      </div>
+      <p class="calc-out" id="calcOut" aria-live="polite">Sem estrutura, a transmissão pode consumir <b>de 10% a 20% do valor</b> entre ITCMD, custas, taxas e honorários. Planejar antes permite conhecer esses custos e prazos com antecedência.</p>
+      <a class="calc-link" href="diagnostico-180.html" data-track="calc-d180">Ver os riscos do meu caso no Diagnóstico 180 &rarr;</a>
+      <p class="calc-nota">Estimativa geral, só para referência. Não usa nem guarda os dados digitados.</p>
+    </div>
+  </div>
+</section>
+
 <!-- ================= 04 · SERVIÇOS ================= -->
 <section id="servicos">
   <div class="container">
     <div class="section-head">
       <p class="eyebrow">Soluções por necessidade</p>
-      <h2>Quatro frentes de atuação: sucessão, holding, sócios e partilha.</h2>
+      <h2>Quatro frentes de atuação: sócios, sucessão, holding e partilha.</h2>
     </div>
     <div class="frentes">
+      <div class="card frente" id="governanca">
+        <h3>Acordo de sócios e governança familiar</h3>
+        <p>Regras claras para decisões, entrada e saída de sócios e participação das próximas gerações no negócio.</p>
+        <p class="instr">Acordo de sócios · Protocolo familiar · Conselhos e regras de decisão</p>
+        <div class="frente-links"><a class="frente-link frente-link-diag" href="acordo-de-socios" data-track="servicos-acordo-socios">Fazer o diagnóstico de acordo de sócios &rarr;</a><a class="frente-link" href="artigo-acordo-de-socios.html" data-track="servicos-artigo">Ler sobre o tema &rarr;</a></div>
+      </div>
       <div class="card frente" id="sucessao">
         <h3>Planejamento patrimonial e sucessório</h3>
         <p>Organização da transmissão do patrimônio entre gerações, com previsibilidade de custos, prazos e regras.</p>
@@ -896,12 +936,6 @@ h2{text-wrap:balance}
         <p>Separação e organização dos bens pessoais e empresariais em estruturas adequadas à realidade da família.</p>
         <p class="instr">Holding familiar · Revisão de contrato social · Integralização de bens</p>
         <a class="frente-link" href="artigo-holding-familiar.html" data-track="servicos-artigo">Ler sobre o tema &rarr;</a>
-      </div>
-      <div class="card frente" id="governanca">
-        <h3>Governança familiar e acordos de sócios</h3>
-        <p>Regras claras para decisões, entrada e saída de sócios e participação das próximas gerações no negócio.</p>
-        <p class="instr">Acordo de sócios · Protocolo familiar · Conselhos e regras de decisão</p>
-        <div class="frente-links"><a class="frente-link frente-link-diag" href="acordo-de-socios" data-track="servicos-acordo-socios">Fazer o diagnóstico de acordo de sócios &rarr;</a><a class="frente-link" href="artigo-acordo-de-socios.html" data-track="servicos-artigo">Ler sobre o tema &rarr;</a></div>
       </div>
       <div class="card frente" id="contratos">
         <h3>Organização patrimonial em divórcio e inventário</h3>
@@ -928,7 +962,7 @@ h2{text-wrap:balance}
     <p class="metodo-nota">O <b>Diagnóstico 180</b> é gratuito. A <b>viabilidade estratégica</b> é contratada à parte, com entrega de parecer; a implementação é opcional e tem escopo e honorários próprios. Você decide se e quando seguir.</p>
     <div class="metodo-ctas">
       <a class="btn btn-primary btn-arrow" href="diagnostico-180.html" data-track="metodologia">Fazer o Diagnóstico 180</a>
-      <a class="btn btn-outline" href="#contato" data-track="metodologia-alt">Solicitar conversa inicial</a>
+      <a class="btn btn-outline" href="#contato" data-track="metodologia-alt">Já existe um conflito? Fale comigo</a>
     </div>
     <p class="cta-selo cta-selo-centro">Conversa inicial sem custo · 20 minutos · sem compromisso</p>
   </div>
@@ -978,7 +1012,7 @@ h2{text-wrap:balance}
       <div class="cred">
         <p class="cred-tag">Habilitação</p>
         <h3>Advogada — OAB/RS 114.654</h3>
-        <p><b>Mais de 10 anos de atuação</b>, dedicados ao planejamento patrimonial, sucessório e societário da família e da empresa. Trabalho preventivo: estruturar antes do conflito, não depois.</p>
+        <p><b>Mais de 10 anos de atuação</b>, dedicados ao planejamento patrimonial, sucessório e societário da família e da empresa. Atuação na prevenção e também quando o conflito já existe.</p>
       </div>
       <div class="cred">
         <p class="cred-tag">Formação</p>
@@ -1055,6 +1089,8 @@ h2{text-wrap:balance}
       <details><summary>O Diagnóstico 180 é realmente gratuito? O que está incluído?</summary><p>Sim, é gratuito e sem compromisso. São 30 perguntas de múltipla escolha, uma por tela, em 5 blocos (abertura, empresarial, família, societário e governança), respondidas on-line em cerca de 8 minutos. Os dados de contato só são pedidos no final. Ao concluir, você vê na hora o nível de risco de cada área (empresa, família, sociedade e governança), em linguagem simples, com o que cada risco significa na prática, e baixa o relatório completo em PDF. Depois, em uma conversa confidencial de até 20 minutos, eu reviso o resultado e apresento o mapeamento das principais vulnerabilidades jurídicas do seu cenário e as prioridades de ação. Sem letras miúdas e sem pacote fechado: o que você recebe nessa etapa é a leitura do seu caso, não uma proposta comercial. Se fizer sentido seguir, o passo seguinte é a viabilidade estratégica, que já faz parte do Planejamento 360 e é contratada à parte.</p></details>
       <details><summary>O atendimento é presencial ou on-line?</summary><p>On-line, para famílias e empresários de todo o Brasil, com reuniões por vídeo e assinatura digital. Quando necessário, coordeno cartórios e órgãos locais em cada estado.</p></details>
       <details><summary>Minhas informações ficam protegidas?</summary><p>Sim. Tudo o que você compartilha é protegido pelo sigilo profissional previsto no Estatuto da Advocacia e pela LGPD.</p></details>
+      <p class="faq-grupo">Sobre sócios</p>
+      <details><summary>Já estou em conflito com o meu sócio. Por onde começo?</summary><p>Pela conversa, e não pelo diagnóstico. Escreva pelo WhatsApp ou pelo formulário e conte em poucas linhas a situação, sem enviar documentos nessa primeira mensagem. O contrato social e um eventual acordo de sócios são o ponto de partida da análise, por isso é bom localizá-los. Antes de assinar, retirar-se da empresa ou responder a uma notificação, procure orientação.</p></details>
       <p class="faq-grupo">Sobre planejamento e holding</p>
       <details><summary>Preciso ter um patrimônio grande para fazer planejamento?</summary><p>Não. Famílias com imóveis, uma empresa ou investimentos já enfrentam custo e demora de inventário e riscos societários. A conversa inicial serve justamente para entender se, e o que, faz sentido no seu caso.</p></details>
       <details><summary>Qual é o momento certo de começar?</summary><p>O melhor momento é enquanto você está no comando: com saúde, lucidez e liberdade para decidir. O planejamento feito em vida permite escolher as regras, ouvir a família e testar a estrutura com calma. Depois de uma morte ou de uma incapacidade, quem decide é a lei, por meio de inventário, curatela ou partilha, e nem sempre do jeito que você gostaria. Alguns momentos costumam acelerar essa conversa: o crescimento da empresa, a entrada dos filhos no negócio, um casamento ou divórcio na família, uma venda ou aquisição relevante. Mesmo assim, não é preciso esperar um desses eventos para começar.</p></details>
@@ -1081,7 +1117,7 @@ h2{text-wrap:balance}
         <div><b>Camila Conrad · OAB/RS 114.654</b><span>Advogada · responde pessoalmente</span></div>
       </div>
       <p class="desc">Conte brevemente o contexto. Retorno pelo WhatsApp para agendarmos a conversa. Nesta etapa, não é preciso enviar documentos nem detalhes do patrimônio.</p>
-      <p class="contato-alt">Quer chegar à conversa com o retrato já pronto? Faça antes o <a href="diagnostico-180.html" data-track="contato-d180">Diagnóstico 180</a>: em cerca de 8 minutos você recebe o relatório em PDF, que orienta a nossa primeira conversa.</p>
+      <p class="contato-alt">Ainda não há conflito e você quer prevenir? Comece pelo <a href="diagnostico-180.html" data-track="contato-d180">Diagnóstico 180</a>: em cerca de 8 minutos você recebe o relatório em PDF, que orienta a nossa primeira conversa.</p>
       <div class="canais">
         <a href="mailto:contato@protecaofamiliaempresa.com" data-track="contato"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>contato@protecaofamiliaempresa.com</a>
       </div>
@@ -1113,9 +1149,10 @@ h2{text-wrap:balance}
         <label for="f-assunto">Perfil da demanda <span class="req">*</span></label>
         <select id="f-assunto" name="Assunto" required>
           <option value="" selected disabled>Selecione…</option>
+          <option>Conflito entre sócios</option>
+          <option>Acordo de sócios / governança familiar</option>
           <option>Planejamento patrimonial e sucessório</option>
           <option>Estruturação societária / holding familiar</option>
-          <option>Governança familiar / acordo de sócios</option>
           <option>Divórcio ou inventário com patrimônio</option>
           <option>Ainda não sei — quero orientação</option>
         </select>
@@ -1138,7 +1175,7 @@ h2{text-wrap:balance}
     <p class="footer-lema">Informação liberta. <span>Estrutura sustenta.</span></p>
     <div class="footer-grid">
       <div>
-        <span class="brand"><svg width="30" height="18" viewBox="0 0 40 22" fill="none" aria-hidden="true"><path d="M11 1C5.5 1 1 5.5 1 11s4.5 10 10 10c4 0 7-2 9-5.2M29 21c5.5 0 10-4.5 10-10S34.5 1 29 1c-4 0-7 2-9 5.2" stroke="#CDB88E" stroke-width="2.2" stroke-linecap="round"/></svg><b>Contin<span class="uu">uu</span>m Capital</b></span>
+        <span class="brand"><span class="marca"><b>Camila Conrad</b><small>Advocacia Patrimonial</small></span></span>
         <p class="brand-desc">Planejamento patrimonial, sucessório e societário para família e empresa.</p>
         <p class="footer-oab">Responsável técnica: Camila Conrad · Advogada · OAB/RS 114.654</p>
         <div class="social social-footer"><a href="https://www.instagram.com/camilaconradadvogada/" target="_blank" rel="noopener" aria-label="Instagram de Camila Conrad"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>Instagram</span></a><a href="https://www.linkedin.com/in/camila-conrad" target="_blank" rel="noopener" aria-label="LinkedIn de Camila Conrad"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.2c0-1.24-.02-2.84-1.73-2.84-1.73 0-2 1.35-2 2.75V21h-4z"/></svg><span>LinkedIn</span></a></div>
@@ -1146,9 +1183,9 @@ h2{text-wrap:balance}
       <div>
         <h4>Serviços</h4>
         <ul>
+          <li><a href="acordo-de-socios">Acordo de sócios</a></li>
           <li><a href="#sucessao">Patrimonial e sucessório</a></li>
           <li><a href="#holdings">Holding familiar</a></li>
-          <li><a href="#governanca">Governança e sócios</a></li>
           <li><a href="#contratos">Divórcio e inventário</a></li>
         </ul>
       </div>
@@ -1167,6 +1204,7 @@ h2{text-wrap:balance}
           <li><a href="diagnostico-180.html">Diagnóstico 180</a></li>
           <li><a href="blog.html">Artigos</a></li>
           <li><a href="politica-de-privacidade.html">Política de privacidade</a></li>
+          <li><a href="https://simulador.protecaofamiliaempresa.com/" target="_blank" rel="noopener" data-track="rodape-simulador">Para advogados: simulador</a></li>
         </ul>
       </div>
     </div>

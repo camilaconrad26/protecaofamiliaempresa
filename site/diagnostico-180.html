@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<script src="track.js?v=20261212b"></script>
+<script src="track.js?v=20261224a"></script>
 <style>
 :root{--cream:#F7F3EA;--cream-2:#FDFBF6;--ink:#1C2B22;--green-950:#122419;--green-900:#16301F;--green-800:#1E4230;--panel-line:#2E4F3C;--gold:#B2986B;--gold-light:#CDB88E;--muted:#68756D;--line:#E6E0D1;--serif:'Playfair Display',Georgia,serif;--sans:'Hanken Grotesk',sans-serif}
 *{margin:0;padding:0;box-sizing:border-box}
@@ -127,16 +127,19 @@ footer a{text-decoration:underline}
 body:has(#t-inicio:not(.ativa)) .topbar a.volta{display:none}
 .so-cel{display:none}
 @media(max-width:640px){.so-cel{display:inline-flex;margin:4px 0 22px}}
+/* Marca única */
+.brand .marca{display:flex;flex-direction:column;line-height:1.12}
+.brand .marca b{font-weight:500}
+.brand .marca small{font-family:var(--sans,'Hanken Grotesk',sans-serif);font-size:.6rem;font-weight:600;letter-spacing:.17em;text-transform:uppercase;color:var(--muted);margin-top:2px}
+@media(max-width:400px){.brand .marca b{font-size:.95rem}.brand .marca small{font-size:.52rem;letter-spacing:.07em}.header .container{gap:8px}.header .menu-toggle{padding:8px 4px;margin-left:0}}
+@media(max-width:340px){.topbar .in{padding:0 16px}.topbar .back,.topbar a.volta{font-size:.8rem}}
 </style>
 </head>
 <body>
 
 <header class="topbar">
   <div class="in">
-    <a href="index.html" class="brand" aria-label="Continuum Capital — voltar ao site">
-      <svg width="28" height="17" viewBox="0 0 40 22" fill="none" aria-hidden="true"><path d="M11 1C5.5 1 1 5.5 1 11s4.5 10 10 10c4 0 7-2 9-5.2M29 21c5.5 0 10-4.5 10-10S34.5 1 29 1c-4 0-7 2-9 5.2" stroke="#16301F" stroke-width="2.2" stroke-linecap="round"/></svg>
-      <b>Contin<span class="uu">uu</span>m Capital</b>
-    </a>
+    <a href="index.html" class="brand" aria-label="Camila Conrad · Advocacia Patrimonial — voltar ao site"><span class="marca"><b>Camila Conrad</b><small>Advocacia Patrimonial</small></span></a>
     <div class="topo-dir"><a class="volta" href="index.html">&larr; Voltar ao site</a><span class="pill">Diagnóstico 180</span></div>
   </div>
 </header>
@@ -157,6 +160,7 @@ body:has(#t-inicio:not(.ativa)) .topbar a.volta{display:none}
       </ol>
       <div class="eixos-lista"><span>Abertura</span><span>Empresarial</span><span>Família</span><span>Societário</span><span>Governança</span></div>
       <button class="btn btn-gold btn-lg" id="btnComecar" type="button">Começar o diagnóstico →</button>
+      <p style="font-size:.95rem;margin:18px 0 0">Já existe um conflito? <a href="https://wa.me/5551998635168?text=Ol%C3%A1%2C%20Dra.%20Camila!%20Vim%20pelo%20site.%20J%C3%A1%20existe%20um%20conflito%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener" data-track="d180-conflito" style="font-weight:600;text-decoration:underline;text-underline-offset:3px">Fale direto com o escritório</a>.</p>
       <div class="sigilo">🔒&nbsp;<span>As respostas são sigilosas, nos termos do Estatuto da Advocacia, do Código de Ética e da LGPD. Os seus dados de contato só são pedidos no final.</span></div>
       <p class="assin"><b>Camila Conrad</b> · Advogada · OAB/RS 114.654</p>
     </div>
@@ -210,7 +214,7 @@ body:has(#t-inicio:not(.ativa)) .topbar a.volta{display:none}
   </section>
 </main>
 
-<footer>Continuum Capital — Advocacia Patrimonial · Responsável técnica: Camila Conrad · Advogada · OAB/RS 114.654<br><a href="politica-de-privacidade.html">Política de privacidade</a></footer>
+<footer>Camila Conrad · Advocacia Patrimonial · Responsável técnica: Camila Conrad · Advogada · OAB/RS 114.654<br><a href="politica-de-privacidade.html">Política de privacidade</a></footer>
 
 <a class="wa-float" href="https://wa.me/5551998635168?text=Ol%C3%A1%2C%20Dra.%20Camila!%20Estou%20no%20Diagn%C3%B3stico%20180%20e%20tenho%20uma%20d%C3%BAvida." target="_blank" rel="noopener" data-track="d180-flutuante" aria-label="Tirar dúvida pelo WhatsApp"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg></a>
 

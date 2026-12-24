@@ -1,4 +1,4 @@
-/* Continuum Capital — envio dos formulários (CRM Supabase + aviso por e-mail)
+/* Camila Conrad · Advocacia Patrimonial — envio dos formulários (CRM Supabase + aviso por e-mail)
    -------------------------------------------------------------------------
    ORDEM DE PRIORIDADE (reescrito em 05/11/2026):
      1. O lead é GRAVADO NO BANCO (Supabase). É isso que garante que ele não se perde.

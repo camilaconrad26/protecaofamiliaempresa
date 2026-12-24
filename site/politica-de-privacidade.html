@@ -3,93 +3,164 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Política de Privacidade — Continuum Capital</title>
-<meta name="description" content="Política de privacidade e tratamento de dados pessoais da Continuum Capital, em conformidade com a LGPD (Lei nº 13.709/2018).">
+<title>Política de Privacidade | Camila Conrad Advocacia Patrimonial</title>
+<meta name="description" content="Quais dados o site de Camila Conrad Advocacia Patrimonial coleta, para que usa, com quem compartilha e como exercer os seus direitos (LGPD).">
 <link rel="canonical" href="https://protecaofamiliaempresa.com/politica-de-privacidade.html">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--cream:#F7F3EA;--ink:#1C2B22;--green-900:#16301F;--green-800:#1E4230;--gold:#B2986B;--muted:#5C6963;--line:#E6E0D1}
+:root{--cream:#F7F3EA;--cream-2:#FDFBF6;--ink:#1C2B22;--green-900:#16301F;--green-800:#1E4230;--gold:#B2986B;--muted:#5C6963;--line:#E6E0D1;--serif:'Playfair Display',Georgia,serif;--sans:'Hanken Grotesk',sans-serif}
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Hanken Grotesk',sans-serif;background:var(--cream);color:var(--ink);line-height:1.7}
-.wrap{max-width:760px;margin:0 auto;padding:64px 24px 96px}
-.back{display:inline-flex;align-items:center;gap:8px;font-size:.9rem;font-weight:600;color:var(--green-800);text-decoration:none;margin-bottom:40px}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.7}
+.topbar{position:sticky;top:0;z-index:20;background:rgba(247,243,234,.96);border-bottom:1px solid var(--line)}
+.topbar .in{max-width:760px;margin:0 auto;padding:0 24px;height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{font-family:var(--serif);font-size:1.15rem;color:var(--green-900);text-decoration:none}
+.back{font-size:.9rem;font-weight:600;color:var(--green-800);text-decoration:none;padding:10px 0;white-space:nowrap}
 .back:hover{text-decoration:underline}
-h1{font-family:'Playfair Display',serif;font-size:2.2rem;font-weight:500;margin-bottom:8px}
-.updated{font-size:.85rem;color:var(--muted);margin-bottom:40px}
-h2{font-family:'Playfair Display',serif;font-size:1.3rem;font-weight:600;margin:36px 0 12px;color:var(--green-900)}
-p,li{color:#3A473F;font-size:.98rem;margin-bottom:12px}
-ul{padding-left:22px;margin-bottom:12px}
-a{color:var(--green-800)}
-.note{background:#FDFBF6;border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:8px;padding:18px 20px;margin:28px 0;font-size:.92rem;color:var(--muted)}
+.wrap{max-width:760px;margin:0 auto;padding:56px 24px 96px}
+h1{font-family:var(--serif);font-size:clamp(1.9rem,6vw,2.4rem);line-height:1.15;font-weight:500;margin-bottom:8px}
+.updated{font-size:.88rem;color:var(--muted);margin-bottom:32px}
+h2{font-family:var(--serif);font-size:1.35rem;line-height:1.3;font-weight:600;margin:44px 0 12px;color:var(--green-900)}
+h3{font-size:1rem;font-weight:600;margin:22px 0 6px;color:var(--ink)}
+p,li{color:#3A473F;font-size:1rem;margin-bottom:12px}
+li{margin-bottom:8px}
+ul{padding-left:22px;margin-bottom:14px}
+main a{color:var(--green-800)}
+.resumo{background:var(--cream-2);border:1px solid var(--line);border-radius:12px;padding:22px 24px 14px;margin:0 0 12px}
+.resumo h2{margin:0 0 10px;font-size:1.15rem}
+.medicao{background:var(--cream-2);border:1px solid var(--line);border-radius:12px;padding:20px 24px;margin:20px 0}
+.medicao p{margin-bottom:14px}
+.medicao button{font:600 .95rem var(--sans);background:var(--green-900);color:#F4EFE3;border:0;border-radius:8px;padding:13px 20px;cursor:pointer}
+.medicao button:hover{background:var(--green-800)}
+.medicao button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+footer{border-top:1px solid var(--line);padding:24px;text-align:center;font-size:.85rem;color:var(--muted)}
+/* Marca única */
+.brand .marca{display:flex;flex-direction:column;line-height:1.12}
+.brand .marca b{font-weight:500}
+.brand .marca small{font-family:var(--sans,'Hanken Grotesk',sans-serif);font-size:.6rem;font-weight:600;letter-spacing:.17em;text-transform:uppercase;color:var(--muted);margin-top:2px}
+@media(max-width:400px){.brand .marca b{font-size:.95rem}.brand .marca small{font-size:.52rem;letter-spacing:.07em}.header .container{gap:8px}.header .menu-toggle{padding:8px 4px;margin-left:0}}
+@media(max-width:340px){.ext{display:none}.topbar .in{padding:0 16px}.topbar .back,.topbar a.volta{font-size:.8rem}}
 </style>
-<script src="track.js"></script>
+<script src="track.js?v=20261224a"></script>
 </head>
 <body>
-<div class="wrap">
-  <a class="back" href="index.html">← Voltar ao site</a>
+<header class="topbar"><div class="in">
+  <a class="brand" href="index.html" aria-label="Camila Conrad · Advocacia Patrimonial — início"><span class="marca"><b>Camila Conrad</b><small>Advocacia Patrimonial</small></span></a>
+  <a class="back" href="index.html">← Voltar<span class="ext"> ao site</span></a>
+</div></header>
+
+<main class="wrap">
   <h1>Política de Privacidade</h1>
-  <p class="updated">Última atualização: novembro de 2026</p>
+  <p class="updated">Última atualização: 24 de dezembro de 2026</p>
 
-  <p><strong>Camila Conrad — Advocacia Patrimonial</strong>, advogada inscrita na OAB/RS sob o nº 114.654, que usa a marca Continuum Capital ("nós"), respeita a sua privacidade e trata dados pessoais em conformidade com a Lei Geral de Proteção de Dados Pessoais — LGPD (Lei nº 13.709/2018). Esta política explica quais dados coletamos por meio do site <a href="https://protecaofamiliaempresa.com">protecaofamiliaempresa.com</a>, para que os usamos e quais são os seus direitos.</p>
+  <div class="resumo">
+    <h2>Em resumo</h2>
+    <ul>
+      <li>Pedimos os dados necessários para responder ao seu contato e gerar o diagnóstico que você solicitou.</li>
+      <li>Não vendemos dados. As suas respostas e a sua nota de risco não são enviadas ao Google nem à Meta.</li>
+      <li>Você pode pedir acesso, correção ou exclusão pelo e-mail <a href="mailto:contato@protecaofamiliaempresa.com">contato@protecaofamiliaempresa.com</a>.</li>
+      <li>Você pode <a href="#medicao">desligar a medição de audiência</a> nesta página.</li>
+    </ul>
+  </div>
 
-  <h2>1. Quais dados coletamos</h2>
+  <h2>1. Quem é responsável pelos seus dados</h2>
+  <p><strong>Camila Conrad · Advocacia Patrimonial</strong>, advogada inscrita na OAB/RS sob o nº 114.654, é a controladora dos dados tratados neste site, nos termos da Lei Geral de Proteção de Dados Pessoais (LGPD, Lei nº 13.709/2018).</p>
+
+  <h2>2. Quais dados coletamos</h2>
+  <h3>Formulário de contato</h3>
+  <p>Nome, WhatsApp, e-mail (opcional), perfil da demanda e o contexto que você decidir escrever.</p>
+  <h3>Diagnóstico 180 e diagnóstico de acordo de sócios</h3>
+  <p>Nome, WhatsApp, e-mail, cidade, empresa, as suas respostas ao questionário e a nota de risco calculada a partir delas. No Diagnóstico 180, também a ordem de prioridades e o contexto adicional, se você os enviar na página de resultado. No diagnóstico de acordo de sócios, a campanha que trouxe você ao site, quando houver.</p>
+  <p>O relatório em PDF é montado no seu navegador e não fica guardado depois que você fecha a página. Uma cópia das respostas e do resumo da análise é registrada no escritório para preparar a conversa inicial.</p>
+  <h3>WhatsApp</h3>
+  <p>O seu número, o nome do perfil e as mensagens que você enviar, inclusive áudios. O primeiro atendimento pode ser feito por uma assistente virtual com inteligência artificial, e os áudios podem ser transcritos automaticamente. Você pode pedir para falar com uma pessoa da equipe a qualquer momento.</p>
+  <h3>Navegação</h3>
+  <p>Páginas visitadas, origem do acesso, tipo de dispositivo, navegador, região aproximada e cliques em botões, por meio das ferramentas descritas no item 7.</p>
+
+  <h2>3. Para que usamos e com qual base legal</h2>
   <ul>
-    <li><strong>Dados fornecidos por você:</strong> nome, e-mail, telefone, cidade, empresa, assunto de interesse, o conteúdo da mensagem enviada pelo formulário de contato e as respostas ao questionário Diagnóstico 180, inclusive a ordem de prioridades e o contexto que você decidir informar na página de resultado.</li>
-    <li><strong>Relatório do Diagnóstico 180:</strong> a análise e o relatório em PDF são gerados no seu próprio navegador e ficam disponíveis apenas durante a sessão. Uma cópia das respostas e do resumo da análise é registrada com sigilo para preparar a conversa inicial.</li>
-    <li><strong>Dados de navegação:</strong> caso ferramentas de estatística estejam ativas, dados agregados de acesso (páginas visitadas, origem do acesso, tipo de dispositivo), sem identificação individual.</li>
+    <li><strong>Responder ao seu contato, gerar o diagnóstico e preparar a conversa inicial:</strong> procedimentos preliminares a contrato, a seu pedido (art. 7º, V, da LGPD), e o consentimento dado no envio do formulário (art. 7º, I).</li>
+    <li><strong>Cumprir obrigações legais e regulatórias:</strong> art. 7º, II.</li>
+    <li><strong>Medir a audiência do site e o desempenho dos anúncios:</strong> legítimo interesse (art. 7º, IX), com o direito de se opor a qualquer momento (item 7).</li>
   </ul>
+  <p>A nota de risco dos diagnósticos é calculada automaticamente, por regras fixas, a partir das suas respostas. Ela é informativa, e você pode pedir que uma pessoa a revise.</p>
 
-  <h2>2. Para que usamos os seus dados</h2>
+  <h2>4. Com quem os dados são compartilhados</h2>
+  <p>Não vendemos os seus dados nem os cedemos a terceiros para fins comerciais. Para funcionar, o site e o atendimento dependem de fornecedores de tecnologia:</p>
   <ul>
-    <li>Responder ao seu contato e dar seguimento à sua solicitação de diagnóstico ou orçamento;</li>
-    <li>Elaborar o diagnóstico patrimonial solicitado por você;</li>
-    <li>Cumprir obrigações legais ou regulatórias;</li>
-    <li>Melhorar o conteúdo e a experiência do site (dados agregados).</li>
+    <li><strong>HostGator e Titan:</strong> hospedagem do site e e-mail;</li>
+    <li><strong>Supabase:</strong> banco de dados dos contatos e dos diagnósticos;</li>
+    <li><strong>WhatsApp (Meta):</strong> troca de mensagens;</li>
+    <li><strong>Provedores de inteligência artificial:</strong> geração das respostas da assistente virtual e transcrição de áudios no WhatsApp;</li>
+    <li><strong>Google e Meta:</strong> medição de audiência e de anúncios (item 7).</li>
   </ul>
-  <p>A base legal principal do tratamento é a <strong>execução de procedimentos preliminares a contrato</strong> a pedido do titular (art. 7º, V, da LGPD) e o <strong>consentimento</strong> manifestado no envio do formulário (art. 7º, I).</p>
+  <p>Os dados também podem ser fornecidos a autoridades quando houver obrigação legal ou ordem judicial, respeitado o sigilo profissional da advocacia.</p>
 
-  <h2>3. Compartilhamento</h2>
-  <p>Não vendemos nem compartilhamos seus dados pessoais com terceiros para fins comerciais. Os dados enviados pelos formulários são processados por provedores de tecnologia estritamente necessários à operação do site, que atuam como operadores de dados:</p>
+  <h2>5. Onde ficam e por quanto tempo</h2>
+  <p>O banco de dados dos contatos e dos diagnósticos fica em servidores no Brasil. Alguns dos fornecedores citados podem tratar dados em outros países, na forma dos arts. 33 a 36 da LGPD.</p>
+  <p>Os dados são mantidos pelo tempo necessário à finalidade para a qual foram coletados ou pelo prazo exigido por lei. Adotamos medidas técnicas e organizacionais para protegê-los contra acesso não autorizado, perda ou alteração. O que você nos conta também é protegido pelo sigilo profissional previsto no Estatuto da Advocacia.</p>
+
+  <h2>6. Seus direitos</h2>
+  <p>Você pode, a qualquer momento e sem custo (art. 18 da LGPD):</p>
   <ul>
-    <li><strong>Hospedagem do site e envio de e-mail</strong> — HostGator e Titan;</li>
-    <li><strong>Banco de dados dos contatos recebidos</strong> — Supabase;</li>
-    <li><strong>Medição de audiência e de anúncios</strong> — Google e Meta (ver item 6).</li>
+    <li>confirmar se tratamos os seus dados e ter acesso a eles;</li>
+    <li>corrigir dados incompletos, inexatos ou desatualizados;</li>
+    <li>pedir a anonimização, o bloqueio ou a eliminação de dados desnecessários;</li>
+    <li>pedir a portabilidade;</li>
+    <li>saber com quem os dados foram compartilhados;</li>
+    <li>retirar o consentimento e pedir a eliminação dos dados tratados com base nele;</li>
+    <li>opor-se ao tratamento baseado em legítimo interesse.</li>
   </ul>
+  <p>Basta escrever para <a href="mailto:contato@protecaofamiliaempresa.com">contato@protecaofamiliaempresa.com</a>. Você também pode apresentar reclamação à Autoridade Nacional de Proteção de Dados (ANPD).</p>
 
-  <h2>4. Armazenamento e segurança</h2>
-  <p>Os dados são mantidos pelo tempo necessário ao atendimento da finalidade para a qual foram coletados ou pelo prazo exigido por lei. Adotamos medidas técnicas e organizacionais razoáveis para proteger os dados contra acesso não autorizado, perda ou alteração.</p>
+  <h2 id="medicao">7. Cookies e medição de audiência</h2>
+  <p><strong>Google Analytics 4:</strong> grava cookies no seu navegador para mostrar como as páginas são encontradas e usadas.</p>
+  <p><strong>Meta Pixel:</strong> mede o desempenho dos nossos anúncios no Facebook e no Instagram. Registra a visita às páginas e ações como o clique no WhatsApp e a conclusão de um formulário. A Meta pode usar essas informações para exibir anúncios nossos a você e a públicos semelhantes.</p>
+  <p><strong>O que não enviamos a nenhum dos dois:</strong> nome, telefone, e-mail, mensagens, respostas dos questionários e nota de risco.</p>
+  <p>Google e Meta também tratam esses dados segundo as próprias políticas: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">política do Google</a> e <a href="https://www.facebook.com/privacy/policy" target="_blank" rel="noopener">política da Meta</a>.</p>
+  <div class="medicao" id="caixaMedicao">
+    <p id="medicaoTxt" role="status">Para desligar o Google Analytics e o Meta Pixel, ative o JavaScript ou bloqueie os cookies nas configurações do navegador.</p>
+    <button type="button" id="medicaoBtn" hidden>Desligar a medição neste navegador</button>
+  </div>
+  <p>O site também guarda, só no seu navegador, as respostas em andamento dos questionários, para você continuar de onde parou, o horário dos últimos envios, para evitar abusos, e a sua escolha sobre a medição. Você pode apagar tudo nas configurações do navegador.</p>
 
-  <h2>5. Seus direitos (art. 18 da LGPD)</h2>
-  <p>Você pode, a qualquer momento, solicitar:</p>
-  <ul>
-    <li>Confirmação da existência de tratamento e acesso aos seus dados;</li>
-    <li>Correção de dados incompletos, inexatos ou desatualizados;</li>
-    <li>Anonimização, bloqueio ou eliminação de dados desnecessários;</li>
-    <li>Revogação do consentimento e eliminação dos dados tratados com base nele;</li>
-    <li>Informação sobre compartilhamentos realizados.</li>
-  </ul>
-
-  <h2>6. Cookies e medição de audiência</h2>
-  <p>Este site utiliza o <strong>Google Analytics 4</strong> para entender como as páginas são encontradas e utilizadas. Para isso, são gravados <strong>cookies</strong> no seu navegador e coletados dados de navegação: páginas visitadas, tempo de permanência, origem do acesso (por exemplo, buscador ou rede social), tipo de dispositivo, navegador e localização aproximada por região.</p>
-  <p>Esses dados são tratados de forma <strong>agregada e estatística</strong>. Não são usados para identificar você individualmente, não são cruzados com os dados que você envia pelos formulários e não servem para formar perfis de clientes.</p>
-  <p>A base legal deste tratamento é o <strong>legítimo interesse</strong> (art. 7º, IX, da LGPD) em medir e aprimorar a qualidade do site, ponderado com os seus direitos e liberdades fundamentais.</p>
-  <p>Você pode recusar ou apagar cookies a qualquer momento nas configurações do seu navegador, sem prejuízo da navegação. Também é possível bloquear a coleta instalando o <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">complemento de desativação do Google Analytics</a>.</p>
-  <p>O site também utiliza o <strong>Meta Pixel</strong>, da Meta (Facebook e Instagram), para medir o desempenho de anúncios e entender quais conteúdos levam ao contato. Ele registra a visita às páginas e ações como o clique no WhatsApp e o envio do formulário — <strong>sem o conteúdo da sua mensagem e sem os dados que você digitou</strong>. Essas informações podem ser usadas pela Meta para exibir anúncios nossos a você e a públicos semelhantes.</p>
-  <p>Google e Meta atuam como operadoras destes dados. O tratamento que cada uma realiza é regido pelas respectivas políticas: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">política de privacidade da Google</a> e <a href="https://www.facebook.com/privacy/policy" target="_blank" rel="noopener">política de privacidade da Meta</a>.</p>
-  <p>Para bloquear o rastreamento de anúncios da Meta, você pode ajustar as preferências de anúncios na sua conta do Facebook ou do Instagram, ou usar as configurações de cookies do navegador.</p>
-
-  <h2>7. Contato do responsável</h2>
-  <p>Para exercer seus direitos ou esclarecer dúvidas sobre esta política, entre em contato:</p>
-  <p><strong>Camila Conrad — Advocacia Patrimonial</strong> (marca Continuum Capital)<br>
-  Responsável técnica: Camila Conrad · Advogada · OAB/RS 114.654<br>
+  <h2>8. Contato</h2>
+  <p><strong>Camila Conrad · Advocacia Patrimonial</strong><br>
+  Advogada · OAB/RS 114.654<br>
   E-mail: <a href="mailto:contato@protecaofamiliaempresa.com">contato@protecaofamiliaempresa.com</a><br>
   WhatsApp: <a href="https://wa.me/5551998635168">+55 (51) 99863-5168</a></p>
 
-  <h2>8. Alterações desta política</h2>
-  <p>Esta política pode ser atualizada periodicamente. A versão vigente estará sempre disponível nesta página, com a data da última atualização indicada no topo.</p>
+  <h2>9. Alterações desta política</h2>
+  <p>Esta política pode ser atualizada. A versão vigente fica sempre nesta página, com a data no topo.</p>
+</main>
+<footer>© 2026 Camila Conrad · Advocacia Patrimonial · OAB/RS 114.654</footer>
 
-</div>
+<script>
+(function () {
+  var btn = document.getElementById('medicaoBtn'), txt = document.getElementById('medicaoTxt');
+  if (!window.ccMedicao) return;
+  function mostra() {
+    var off = window.ccMedicao.desligada();
+    txt.innerHTML = off
+      ? '<strong>A medição está desligada neste navegador.</strong> O Google Analytics e o Meta Pixel não são carregados nas páginas deste site.'
+      : '<strong>A medição está ligada.</strong> Você pode desligar o Google Analytics e o Meta Pixel neste navegador. O site continua funcionando normalmente.';
+    btn.textContent = off ? 'Ligar a medição de novo' : 'Desligar a medição neste navegador';
+    btn.hidden = false;
+  }
+  btn.addEventListener('click', function () {
+    if (!window.ccMedicao.definir(!window.ccMedicao.desligada())) {
+      txt.textContent = 'O seu navegador não permitiu guardar esta escolha. Use as configurações de cookies do navegador.';
+      return;
+    }
+    location.hash = 'medicao'; location.reload();
+  });
+  mostra();
+})();
+</script>
 </body>
 </html>

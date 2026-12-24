@@ -1,4 +1,4 @@
-/* Continuum Capital — Diagnóstico 180 (versão 2, dez/2026)
+/* Camila Conrad · Advocacia Patrimonial — Diagnóstico 180 (versão 2, dez/2026)
    ----------------------------------------------------------
    Perguntas, escala de maturidade e leitura consultiva por eixo.
    Formato: abertura de percepção (Sim / Não / Não sei) + 4 eixos com 6 perguntas cada,
