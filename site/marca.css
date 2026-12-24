@@ -120,3 +120,4 @@ section.faq{background:#FAF5E9}
 @media(max-width:340px){.cab .container,.header .container{gap:4px}.menu-toggle{padding:10px 2px;margin-left:0}.brand{gap:7px}.brand .marca small{font-size:.54rem;letter-spacing:0}.btn-cab{padding:8px}}
 @media(prefers-reduced-motion:reduce){.eyebrow::before{width:28px!important;transform:none!important}}
 .custo .eyebrow::before{width:28px!important;transform:none!important}
+@media(max-width:680px){.footer a[href*="instagram.com"],.footer a[href*="linkedin.com"]{display:inline-flex;align-items:center;gap:8px;padding:9px 14px!important}}
