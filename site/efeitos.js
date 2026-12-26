@@ -29,6 +29,17 @@
     h.classList.add('fx-ve');
   }
 
+  /* Camadas da abertura: grupo interno, porque o externo já tem a animação de entrada */
+  var est=$('.hero-estratos svg'),cams=$$('.cm',est).map(function(g){
+    var c=document.createElementNS('http://www.w3.org/2000/svg','g');c.setAttribute('class','fx-cam');
+    while(g.firstChild)c.appendChild(g.firstChild);
+    g.appendChild(c);return c});
+  function foca(c){est.classList.toggle('fx-foco',!!c);cams.forEach(function(x){x.classList.toggle('on',x===c)})}
+  if(fino){
+    cams.forEach(function(c){c.addEventListener('pointerenter',function(){foca(c)})});
+    est.addEventListener('pointerleave',function(){foca(null)});
+  }
+
   /* Método: só trava se o conteúdo couber na tela */
   var met=$('#metodologia'),caixa=$('.container',met),trilho=$('.fx-trilho',met),prog=$('.fx-prog',met),dist=0,preso=false,larg=0;
   function mede(){
@@ -53,6 +64,13 @@
     var vh=innerHeight,m=met.getBoundingClientRect(),b=bandas.getBoundingClientRect(),f=foto.getBoundingClientRect();
     var tops=h2s.map(function(h){return h.classList.contains('fx-ve')?1e9:h.getBoundingClientRect().top});
     var meio=fino?null:frentes.map(function(x){var r=x.getBoundingClientRect();return r.top<vh*.5&&r.bottom>vh*.5});
+    /* Celular: o desenho é dividido em faixas iguais; a que cruza a linha da tela é a destacada */
+    var camada=null;
+    if(!fino){
+      var e=est.getBoundingClientRect(),linha=vh*.55;
+      if(scrollY>8&&e.top<linha&&e.bottom>linha) camada=cams[Math.max(0,cams.length-1-Math.floor((linha-e.top)/e.height*cams.length))];
+      foca(camada);
+    }
     h2s.forEach(function(h,i){if(tops[i]<vh*.88)entra(h)});
     if(preso){var p=Math.min(Math.max((58-m.top)/(dist*1.15||1),0),1);trilho.style.transform='translate3d('+(-dist*p).toFixed(1)+'px,0,0)';prog.style.setProperty('--p',p.toFixed(4))}
     if(b.top<vh&&b.bottom>0){var q=(vh-b.top)/(vh+b.height),w=innerWidth;
